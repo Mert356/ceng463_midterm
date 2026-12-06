@@ -1,0 +1,22 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Standardised coefficients (target units per 1 SD of the predictor) for OLS, Ridge and Lasso at the CV-selected and at stronger penalties.}
+\label{tab:q3_coefficients}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+feature & OLS & Ridge (CV alpha=0.001) & Ridge (alpha=1000) & Lasso (CV alpha=0.00631) & Lasso (alpha=0.05) \\
+\midrule
+MedInc & 0.8492 & 0.8492 & 0.7655 & 0.8197 & 0.7439 \\
+HouseAge & 0.1200 & 0.1200 & 0.1546 & 0.1232 & 0.1377 \\
+AveRooms & -0.2552 & -0.2552 & -0.1069 & -0.1888 & -0.0000 \\
+AveBedrms & 0.2974 & 0.2974 & 0.1235 & 0.2296 & 0.0000 \\
+Population & -0.0018 & -0.0018 & 0.0095 & -0.0000 & 0.0000 \\
+AveOccup & -0.0266 & -0.0266 & -0.0309 & -0.0215 & -0.0000 \\
+Latitude & -0.8982 & -0.8982 & -0.4441 & -0.8266 & -0.2490 \\
+Longitude & -0.8746 & -0.8746 & -0.4118 & -0.7989 & -0.2102 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

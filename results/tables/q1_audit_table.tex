@@ -1,0 +1,29 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Dataset audit of the raw Adult data (n = 48842 rows, 15 columns).}
+\label{tab:q1_audit_table}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lllrrrp{3.2cm}p{5.4cm}}
+\toprule
+column & type & unique & missing & missing \% & range / mode & audit note \\
+\midrule
+age & numeric & 74 & 0 & 0.00 & [17, 90] & right-skewed; max 90 looks top-coded \\
+workclass & categorical & 8 & 2799 & 5.73 & top: Private (69\%) & missing values; 'Never-worked'/'Without-pay' very rare \\
+fnlwgt & numeric & 28523 & 0 & 0.00 & [12285, 1.4904e+06] & census sampling weight, not a personal attribute -> DROPPED \\
+education & categorical & 16 & 0 & 0.00 & top: HS-grad (32\%) & 1:1 recoding of education\_num -> DROPPED (redundant) \\
+education\_num & numeric & 16 & 0 & 0.00 & [1, 16] & ordinal (1-16) \\
+marital\_status & categorical & 7 & 0 & 0.00 & top: Married-civ-spouse (46\%) & strongly associated with relationship (V=0.49) \\
+occupation & categorical & 14 & 2809 & 5.75 & top: Prof-specialty (13\%) & missing values (mostly where workclass missing) \\
+relationship & categorical & 6 & 0 & 0.00 & top: Husband (40\%) & encodes sex ('Husband'/'Wife'); V(rel,sex)=0.65 \\
+race & categorical & 5 & 0 & 0.00 & top: White (86\%) & sensitive attribute; highly imbalanced levels \\
+sex & categorical & 2 & 0 & 0.00 & top: Male (67\%) & sensitive attribute \\
+capital\_gain & numeric & 123 & 0 & 0.00 & [0, 99999] & 91.7\% zeros; 244 rows top-coded at 99999 \\
+capital\_loss & numeric & 99 & 0 & 0.00 & [0, 4356] & 95.3\% zeros; heavy tail \\
+hours\_per\_week & numeric & 96 & 0 & 0.00 & [1, 99] & 137 rows at 99 (cap); spike at 40 \\
+native\_country & categorical & 41 & 857 & 1.75 & top: United-States (90\%) & missing values; 2 levels with <20 rows \\
+class & target & 2 & 0 & 0.00 & top: <=50K (76\%) & binary target, imbalanced \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

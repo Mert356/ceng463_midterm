@@ -1,0 +1,21 @@
+\begin{table}[H]
+\centering
+\small
+\caption{FINAL single evaluation of all frozen candidates on the untouched test partition (n = 9758, 2336 positives). Models were fitted on the training partition only; threshold 0.5. 95\% CI: percentile bootstrap over test rows (2,000 resamples).}
+\label{tab:q5_test}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrlrrrrrrrr}
+\toprule
+model & val macro-F1 & test macro-F1 & 95\% CI & test accuracy & test balanced acc. & test ROC-AUC & test PR-AUC & recall >50K & precision >50K & val rank & test rank \\
+\midrule
+Logistic Regression & 0.7734 & 0.7700 & [0.760, 0.780] & 0.8434 & 0.7538 & 0.8954 & 0.7317 & 0.5818 & 0.7115 & 7 & 7 \\
+Categorical NB & 0.7767 & 0.7773 & [0.768, 0.786] & 0.8196 & 0.8132 & 0.9013 & 0.7498 & 0.8009 & 0.5910 & 6 & 6 \\
+k-NN & 0.7847 & 0.7792 & [0.769, 0.789] & 0.8437 & 0.7716 & 0.8946 & 0.7291 & 0.6331 & 0.6889 & 5 & 5 \\
+Decision Tree [SELECTED] & 0.8004 & 0.7960 & [0.786, 0.806] & 0.8596 & 0.7805 & 0.9056 & 0.7717 & 0.6289 & 0.7449 & 3 & 4 \\
+Random Forest & 0.8002 & 0.7997 & [0.790, 0.809] & 0.8641 & 0.7806 & 0.9155 & 0.8004 & 0.6203 & 0.7675 & 4 & 3 \\
+AdaBoost & 0.8047 & 0.8005 & [0.791, 0.810] & 0.8623 & 0.7857 & 0.9191 & 0.8056 & 0.6387 & 0.7490 & 2 & 2 \\
+Gradient Boosting & 0.8163 & 0.8105 & [0.801, 0.820] & 0.8688 & 0.7958 & 0.9244 & 0.8185 & 0.6558 & 0.7629 & 1 & 1 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

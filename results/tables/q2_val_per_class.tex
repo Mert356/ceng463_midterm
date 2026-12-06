@@ -1,0 +1,22 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Per-class precision, recall and F1 on the validation partition.}
+\label{tab:q2_val_per_class}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{llrrrr}
+\toprule
+model & class & precision & recall & F1 & support \\
+\midrule
+Dummy (majority) & <=50K & 0.7606 & 1.0000 & 0.8640 & 7422 \\
+Dummy (majority) & >50K & 0.0000 & 0.0000 & 0.0000 & 2336 \\
+Logistic Regression & <=50K & 0.8766 & 0.9282 & 0.9016 & 7422 \\
+Logistic Regression & >50K & 0.7193 & 0.5848 & 0.6451 & 2336 \\
+Categorical NB & <=50K & 0.9269 & 0.8288 & 0.8751 & 7422 \\
+Categorical NB & >50K & 0.5929 & 0.7924 & 0.6783 & 2336 \\
+k-NN & <=50K & 0.8883 & 0.9162 & 0.9020 & 7422 \\
+k-NN & >50K & 0.7042 & 0.6340 & 0.6673 & 2336 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

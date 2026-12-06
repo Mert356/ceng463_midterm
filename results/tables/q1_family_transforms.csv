@@ -1,0 +1,6 @@
+model family,num. imputation,num. transform,cat. encoding,discretisation,scaling needed?
+Logistic Regression,median,log1p(capital_*) + z-score,one-hot (infrequent bucket),--,yes (gradient/regularisation scale)
+k-NN,median,log1p(capital_*) + z-score,one-hot (infrequent bucket),--,yes (distance metric)
+Gaussian NB (alt. repr.),median,log1p + z-score,one-hot,--,no (per-feature Gaussians)
+Categorical NB,median,--,ordinal codes (unknown -> 0),quantile bins (fit on train),no
+Decision Tree / RF / AdaBoost / GB,median,--,ordinal codes (unknown -> -1),--,no (split thresholds invariant)

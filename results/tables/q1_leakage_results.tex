@@ -1,0 +1,22 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Controlled leakage demonstration. Procedures labelled INVALID are deliberately wrong and are used only for this demonstration. 5-fold stratified CV estimates are computed on (a subset of) the training partition; the validation partition was never seen by any transformation and serves as a reality check.}
+\label{tab:q1_leakage_results}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{p{2.6cm}p{4.2cm}rrrrrrr}
+\toprule
+experiment & procedure & CV macro-F1 & CV std & val macro-F1 & optimism (CV - val) macro-F1 & CV AUC & val AUC & optimism (CV - val) AUC \\
+\midrule
+A: preprocessing & VALID: preprocessing fitted inside each CV fold & 0.776 & 0.008 & 0.773 & 0.002 & 0.901 & 0.899 & 0.002 \\
+A: preprocessing & INVALID: impute/scale/encode fitted on all rows before CV & 0.775 & 0.008 & 0.773 & 0.002 & 0.901 & 0.899 & 0.002 \\
+B: feature selection, pure noise (5000 N(0,1) features) & VALID: SelectKBest(k=20) inside each CV fold & 0.483 & 0.038 & 0.480 & 0.004 & 0.512 & 0.497 & 0.015 \\
+B: feature selection, pure noise (5000 N(0,1) features) & INVALID: SelectKBest(k=20) on all rows before CV & 0.604 & 0.024 & 0.480 & 0.124 & 0.762 & 0.497 & 0.265 \\
+B: feature selection, real features + 5000 noise features & VALID: SelectKBest(k=20) inside each CV fold & 0.748 & 0.040 & 0.739 & 0.009 & 0.878 & 0.877 & 0.001 \\
+B: feature selection, real features + 5000 noise features & INVALID: SelectKBest(k=20) on all rows before CV & 0.759 & 0.048 & 0.739 & 0.020 & 0.889 & 0.877 & 0.012 \\
+C: target encoding of a 11078-level feature & VALID: cross-fitted TargetEncoder inside each CV fold & 0.775 & 0.008 & 0.771 & 0.004 & 0.902 & 0.900 & 0.002 \\
+C: target encoding of a 11078-level feature & INVALID: target mean per level computed on all rows before CV & 0.866 & 0.006 & 0.716 & 0.150 & 0.962 & 0.848 & 0.114 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

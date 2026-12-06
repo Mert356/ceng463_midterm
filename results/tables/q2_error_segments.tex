@@ -1,0 +1,40 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Validation error rate of k-NN by segment (levels with at least 50 rows). Overall error rate = 0.151.}
+\label{tab:q2_error_segments}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{llrrrrr}
+\toprule
+feature & level & n & >50K rate & error rate & FN & FP \\
+\midrule
+relationship & Husband & 3901 & 0.450 & 0.261 & 520 & 499 \\
+relationship & Not-in-family & 2508 & 0.113 & 0.099 & 220 & 28 \\
+relationship & Other-relative & 313 & 0.029 & 0.026 & 5 & 3 \\
+relationship & Own-child & 1547 & 0.017 & 0.016 & 18 & 7 \\
+relationship & Unmarried & 1029 & 0.056 & 0.044 & 43 & 2 \\
+relationship & Wife & 460 & 0.448 & 0.287 & 49 & 83 \\
+education band & <HS & 1287 & 0.056 & 0.051 & 53 & 12 \\
+education band & Assoc & 738 & 0.256 & 0.203 & 76 & 74 \\
+education band & Bachelors & 1593 & 0.417 & 0.214 & 142 & 199 \\
+education band & HS-grad & 3136 & 0.153 & 0.141 & 304 & 138 \\
+education band & Masters+ & 826 & 0.619 & 0.199 & 75 & 89 \\
+education band & Some-college & 2178 & 0.192 & 0.145 & 205 & 110 \\
+age band & [16, 25) & 1710 & 0.015 & 0.018 & 20 & 10 \\
+age band & [25, 35) & 2484 & 0.167 & 0.130 & 204 & 118 \\
+age band & [35, 45) & 2418 & 0.342 & 0.206 & 277 & 222 \\
+age band & [45, 55) & 1752 & 0.387 & 0.217 & 217 & 164 \\
+age band & [55, 65) & 993 & 0.321 & 0.190 & 106 & 83 \\
+age band & [65, 91) & 401 & 0.177 & 0.140 & 31 & 25 \\
+hours band & 35-40 & 5248 & 0.206 & 0.146 & 439 & 328 \\
+hours band & 41-50 & 1745 & 0.394 & 0.208 & 211 & 152 \\
+hours band & <35 & 1718 & 0.070 & 0.056 & 61 & 36 \\
+hours band & >50 & 1047 & 0.429 & 0.239 & 144 & 106 \\
+capital\_gain>0 & no & 9005 & 0.207 & 0.147 & 812 & 516 \\
+capital\_gain>0 & yes & 753 & 0.631 & 0.198 & 43 & 106 \\
+sex & Female & 3243 & 0.111 & 0.082 & 175 & 92 \\
+sex & Male & 6515 & 0.303 & 0.186 & 680 & 530 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

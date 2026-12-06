@@ -1,0 +1,26 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Validation error rate of k-NN by occupation.}
+\label{tab:q2_error_occupation}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+level & n & >50K rate & error rate & FN & FP \\
+\midrule
+Protective-serv & 205 & 0.322 & 0.263 & 27 & 27 \\
+Exec-managerial & 1213 & 0.485 & 0.219 & 119 & 147 \\
+Prof-specialty & 1240 & 0.443 & 0.215 & 107 & 160 \\
+Craft-repair & 1227 & 0.225 & 0.194 & 174 & 64 \\
+Sales & 1120 & 0.268 & 0.175 & 107 & 89 \\
+Tech-support & 303 & 0.277 & 0.172 & 26 & 26 \\
+Transport-moving & 458 & 0.177 & 0.166 & 60 & 16 \\
+Machine-op-inspct & 604 & 0.137 & 0.124 & 63 & 12 \\
+Adm-clerical & 1132 & 0.133 & 0.104 & 62 & 56 \\
+Farming-fishing & 314 & 0.111 & 0.102 & 21 & 11 \\
+Handlers-cleaners & 380 & 0.068 & 0.050 & 15 & 4 \\
+Other-service & 962 & 0.046 & 0.042 & 35 & 5 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

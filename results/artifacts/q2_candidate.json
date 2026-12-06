@@ -1,0 +1,4 @@
+{
+  "error_analysis_candidate": "knn",
+  "best_non_tree_by_cv": "knn"
+}

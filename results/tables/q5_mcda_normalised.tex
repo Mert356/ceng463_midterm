@@ -1,0 +1,21 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Min-max normalised criteria (1 = best among candidates; cost inverted) and weighted score with base weights predictive performance 0.40, robustness 0.20, interpretability 0.15, cost 0.15, implementation simplicity 0.10.}
+\label{tab:q5_mcda_normalised}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrrr}
+\toprule
+model & predictive performance & robustness & interpretability & cost & implementation simplicity & weighted score & rank \\
+\midrule
+Decision Tree & 0.631 & 0.730 & 0.333 & 0.857 & 1.000 & 0.677 & 1 \\
+Categorical NB & 0.077 & 1.000 & 0.667 & 1.000 & 0.500 & 0.531 & 2 \\
+k-NN & 0.263 & 0.923 & 0.000 & 0.931 & 0.500 & 0.479 & 3 \\
+Random Forest & 0.626 & 0.395 & 0.000 & 0.339 & 0.500 & 0.430 & 4 \\
+Gradient Boosting & 1.000 & 0.047 & 0.000 & 0.013 & 0.000 & 0.411 & 5 \\
+Logistic Regression & 0.000 & 0.000 & 1.000 & 0.904 & 1.000 & 0.386 & 6 \\
+AdaBoost & 0.729 & 0.363 & 0.000 & 0.000 & 0.000 & 0.364 & 7 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

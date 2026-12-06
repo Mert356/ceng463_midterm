@@ -1,0 +1,16 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Decision tree: best configuration per split criterion (grid of 192 configurations, 5-fold CV). sklearn's \texttt{log\_loss} criterion is identical to \texttt{entropy}.}
+\label{tab:q4_dt_criterion}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{rllrrrr}
+\toprule
+ccp\_alpha & criterion & max\_depth & min\_samples\_leaf & CV train macro-F1 & CV macro-F1 & CV std \\
+\midrule
+0.0001 & entropy & 12 & 20 & 0.8047 & 0.7901 & 0.0047 \\
+0.0001 & gini & -- & 1 & 0.8261 & 0.7941 & 0.0045 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

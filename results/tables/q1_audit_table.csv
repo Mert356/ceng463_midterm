@@ -1,0 +1,16 @@
+column,type,unique,missing,missing %,range / mode,audit note
+age,numeric,74,0,0.0,"[17, 90]",right-skewed; max 90 looks top-coded
+workclass,categorical,8,2799,5.7307235575938735,top: Private (69%),missing values; 'Never-worked'/'Without-pay' very rare
+fnlwgt,numeric,28523,0,0.0,"[12285, 1.4904e+06]","census sampling weight, not a personal attribute -> DROPPED"
+education,categorical,16,0,0.0,top: HS-grad (32%),1:1 recoding of education_num -> DROPPED (redundant)
+education_num,numeric,16,0,0.0,"[1, 16]",ordinal (1-16)
+marital_status,categorical,7,0,0.0,top: Married-civ-spouse (46%),strongly associated with relationship (V=0.49)
+occupation,categorical,14,2809,5.751197739650301,top: Prof-specialty (13%),missing values (mostly where workclass missing)
+relationship,categorical,6,0,0.0,top: Husband (40%),"encodes sex ('Husband'/'Wife'); V(rel,sex)=0.65"
+race,categorical,5,0,0.0,top: White (86%),sensitive attribute; highly imbalanced levels
+sex,categorical,2,0,0.0,top: Male (67%),sensitive attribute
+capital_gain,numeric,123,0,0.0,"[0, 99999]",91.7% zeros; 244 rows top-coded at 99999
+capital_loss,numeric,99,0,0.0,"[0, 4356]",95.3% zeros; heavy tail
+hours_per_week,numeric,96,0,0.0,"[1, 99]",137 rows at 99 (cap); spike at 40
+native_country,categorical,41,857,1.7546374022357807,top: United-States (90%),missing values; 2 levels with <20 rows
+class,target,2,0,0.0,top: <=50K (76%),"binary target, imbalanced"

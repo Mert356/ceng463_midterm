@@ -1,0 +1,16 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Naive Bayes: effect of the feature representation (controlled comparison, same CV folds).}
+\label{tab:q2_nb_representation}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{p{6.5cm}p{4cm}rr}
+\toprule
+NB variant / representation & best params & CV macro-F1 & CV ROC-AUC \\
+\midrule
+CategoricalNB on quantile-binned numerics + ordinal categories & alpha=0.1, n\_bins=40 & 0.7762 & 0.9026 \\
+GaussianNB on standardised numerics + one-hot categories & var\_smoothing=0.3 & 0.7462 & 0.8749 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

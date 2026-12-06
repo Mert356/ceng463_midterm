@@ -1,0 +1,21 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Rare and unseen categorical levels: handled by the training-fitted encoders ('infrequent' bucket / unknown code).}
+\label{tab:q1_unknown_categories}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+feature & train levels & rare train levels (<20) & val rows in rare levels & val levels unseen in train & val rows missing \\
+\midrule
+workclass & 8 & 2 & 7 & 0 & 551 \\
+marital\_status & 7 & 0 & 0 & 0 & 0 \\
+occupation & 14 & 1 & 2 & 0 & 554 \\
+relationship & 6 & 0 & 0 & 0 & 0 \\
+race & 5 & 0 & 0 & 0 & 0 \\
+sex & 2 & 0 & 0 & 0 & 0 \\
+native\_country & 40 & 9 & 48 & 1 & 180 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

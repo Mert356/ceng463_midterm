@@ -1,0 +1,23 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Class-imbalance interventions evaluated on the validation partition (9758 rows, 2336 positives). Resampling and threshold choice use training data only.}
+\label{tab:q2_imbalance}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lp{4.4cm}rrrrrrr}
+\toprule
+model & intervention & accuracy & macro-F1 & recall <=50K & recall >50K & precision >50K & FN & FP \\
+\midrule
+Dummy & none (majority class) & 0.7606 & 0.4320 & 1.0000 & 0.0000 & 0.0000 & 2336 & 0 \\
+Logistic Regression & none & 0.8460 & 0.7734 & 0.9282 & 0.5848 & 0.7193 & 970 & 533 \\
+Logistic Regression & class\_weight='balanced' & 0.8041 & 0.7655 & 0.7952 & 0.8322 & 0.5612 & 392 & 1520 \\
+Logistic Regression & random oversampling (train only) & 0.8057 & 0.7671 & 0.7974 & 0.8322 & 0.5638 & 392 & 1504 \\
+Logistic Regression & threshold moved to 0.38 (chosen on train OOF) & 0.8382 & 0.7829 & 0.8826 & 0.6969 & 0.6515 & 708 & 871 \\
+k-NN & none & 0.8486 & 0.7847 & 0.9162 & 0.6340 & 0.7042 & 855 & 622 \\
+k-NN & random oversampling (train only) & 0.7922 & 0.7563 & 0.7730 & 0.8532 & 0.5419 & 343 & 1685 \\
+Categorical NB & none (empirical prior) & 0.8200 & 0.7767 & 0.8288 & 0.7924 & 0.5929 & 485 & 1271 \\
+Categorical NB & uniform class prior & 0.7786 & 0.7448 & 0.7513 & 0.8656 & 0.5228 & 314 & 1846 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

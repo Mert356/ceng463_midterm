@@ -1,0 +1,13 @@
+item,value
+python,3.12.16
+os,Darwin 27.2.0 (arm64)
+cpu,Apple M5
+logical_cores,10
+ram_gb,16.0
+seed,42
+n_jobs,8
+package: numpy,2.5.5
+package: pandas,3.1.2
+package: scipy,1.18.1
+package: sklearn,1.9.1
+package: matplotlib,3.11.2

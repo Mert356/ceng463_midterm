@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Absolute deviation (percentage points) of the positive-class rate in the validation and test partitions from the rate of the sampled pool, over 500 repeated 60/20/20 splits.}
+\label{tab:q1_split_comparison}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{llrrrr}
+\toprule
+regime & sampling & mean |dev| (pp) & 95th pct |dev| (pp) & max |dev| (pp) & \% val/test parts with 0 positives \\
+\midrule
+full data (n=48790, 23.9\% pos.) & random & 0.319 & 0.771 & 1.539 & 0.000 \\
+full data (n=48790, 23.9\% pos.) & stratified & 0.002 & 0.002 & 0.002 & 0.000 \\
+small sample (n=200) & random & 4.326 & 10.500 & 20.500 & 0.000 \\
+small sample (n=200) & stratified & 0.500 & 0.500 & 0.500 & 0.000 \\
+rare class (n=1000, 1.5\% pos.) & random & 0.591 & 1.500 & 3.000 & 3.200 \\
+rare class (n=1000, 1.5\% pos.) & stratified & 0.000 & 0.000 & 0.000 & 0.000 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

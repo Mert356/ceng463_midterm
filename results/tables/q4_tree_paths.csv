@@ -1,0 +1,9 @@
+leaf,decision path,train n,train P(>50K),val n,val P(>50K),prediction
+3,NOT marital_status_Married-civ-spouse AND capital_gain <= 7073.5 AND education_num <= 13.5,14758,0.035709445724352896,4940,0.040283400809716596,<=50K
+10,marital_status_Married-civ-spouse AND education_num <= 11.5 AND capital_gain <= 5095.5,8599,0.2898011396674032,2812,0.28733997155049784,<=50K
+13,marital_status_Married-civ-spouse AND education_num > 11.5 AND capital_gain <= 5095.5,3744,0.6541132478632479,1280,0.64375,>50K
+4,NOT marital_status_Married-civ-spouse AND capital_gain <= 7073.5 AND education_num > 13.5,813,0.24969249692496925,296,0.2635135135135135,<=50K
+14,marital_status_Married-civ-spouse AND education_num > 11.5 AND capital_gain > 5095.5,658,0.9969604863221885,186,1.0,>50K
+11,marital_status_Married-civ-spouse AND education_num <= 11.5 AND capital_gain > 5095.5,430,0.9767441860465116,147,0.9931972789115646,>50K
+7,NOT marital_status_Married-civ-spouse AND capital_gain > 7073.5 AND age > 21.0,267,0.9775280898876404,96,0.9791666666666666,>50K
+6,NOT marital_status_Married-civ-spouse AND capital_gain > 7073.5 AND age <= 21.0,5,0.2,1,1.0,<=50K

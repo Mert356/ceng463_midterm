@@ -1,0 +1,19 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Preprocessing per model family. Every step is a pipeline stage fitted on the training data (or the training folds inside CV); missing categories become an explicit 'Missing' level.}
+\label{tab:q1_family_transforms}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{p{2.8cm}p{1.4cm}p{2.6cm}p{3.0cm}p{2.2cm}p{2.6cm}}
+\toprule
+model family & num. imputation & num. transform & cat. encoding & discretisation & scaling needed? \\
+\midrule
+Logistic Regression & median & log1p(capital\_*) + z-score & one-hot (infrequent bucket) & -- & yes (gradient/regularisation scale) \\
+k-NN & median & log1p(capital\_*) + z-score & one-hot (infrequent bucket) & -- & yes (distance metric) \\
+Gaussian NB (alt. repr.) & median & log1p + z-score & one-hot & -- & no (per-feature Gaussians) \\
+Categorical NB & median & -- & ordinal codes (unknown -> 0) & quantile bins (fit on train) & no \\
+Decision Tree / RF / AdaBoost / GB & median & -- & ordinal codes (unknown -> -1) & -- & no (split thresholds invariant) \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

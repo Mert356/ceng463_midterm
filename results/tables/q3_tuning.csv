@@ -1,0 +1,6 @@
+model,search space,selected,CV RMSE (k$)
+Ridge,"alpha: 29 log-spaced values in [1e-3, 1e4]",alpha=0.001,74.33737183996202
+Lasso,"alpha: 26 log-spaced values in [1e-5, 1]",alpha=0.00631,74.12669467829987
+Poly-2 Ridge,degree 2 + alpha as Ridge,alpha=3.162,69.71060045733681
+Decision Tree,"max_depth {4,...,15,None} x min_samples_leaf {1,5,10,20,50}","max_depth=None, min_samples_leaf=20",62.35748634704553
+Random Forest,"200 trees; max_features {0.33,0.5,1.0} x min_samples_leaf {1,3,10}","max_features=0.33, min_samples_leaf=1",50.25593691694503

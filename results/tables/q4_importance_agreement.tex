@@ -1,0 +1,18 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Agreement between built-in (impurity-based) and permutation importance (validation partition, macro-F1 drop, 10 repeats).}
+\label{tab:q4_importance_agreement}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrp{5cm}p{5cm}}
+\toprule
+model & Spearman rank corr. (built-in vs permutation) & top-3 built-in & top-3 permutation \\
+\midrule
+Decision Tree & 0.937 & relationship, education\_num, capital\_gain & relationship, education\_num, capital\_gain \\
+Random Forest & 0.951 & capital\_gain, relationship, education\_num & education\_num, capital\_gain, relationship \\
+AdaBoost & 0.867 & capital\_gain, capital\_loss, age & relationship, capital\_gain, education\_num \\
+Gradient Boosting & 0.951 & relationship, capital\_gain, education\_num & capital\_gain, relationship, education\_num \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

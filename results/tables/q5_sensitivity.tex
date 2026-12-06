@@ -1,0 +1,32 @@
+\begin{table}[H]
+\centering
+\small
+\caption{One-at-a-time weight sensitivity (weights re-normalised after scaling).}
+\label{tab:q5_sensitivity}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{p{8cm}l}
+\toprule
+scenario & winner \\
+\midrule
+base weights & Decision Tree \\
+predictive performance x0.5 & Decision Tree \\
+predictive performance x1.5 & Decision Tree \\
+predictive performance x0 (criterion removed) & Categorical NB \\
+robustness x0.5 & Decision Tree \\
+robustness x1.5 & Decision Tree \\
+robustness x0 (criterion removed) & Decision Tree \\
+interpretability x0.5 & Decision Tree \\
+interpretability x1.5 & Decision Tree \\
+interpretability x0 (criterion removed) & Decision Tree \\
+cost x0.5 & Decision Tree \\
+cost x1.5 & Decision Tree \\
+cost x0 (criterion removed) & Decision Tree \\
+implementation simplicity x0.5 & Decision Tree \\
+implementation simplicity x1.5 & Decision Tree \\
+implementation simplicity x0 (criterion removed) & Decision Tree \\
+predictive performance only & Gradient Boosting \\
+equal weights & Decision Tree \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

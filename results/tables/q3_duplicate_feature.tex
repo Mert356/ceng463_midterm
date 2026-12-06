@@ -1,0 +1,18 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Controlled experiment: a near-copy of MedInc (r > 0.9999) is added; mean and SD of the two standardised coefficients over 50 bootstrap resamples.}
+\label{tab:q3_duplicate_feature}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+model & MedInc mean & MedInc SD & MedInc\_copy mean & MedInc\_copy SD & sum of both \\
+\midrule
+OLS & 0.5190 & 0.5847 & 0.3255 & 0.5834 & 0.8445 \\
+Ridge (alpha=10) & 0.4258 & 0.0371 & 0.4241 & 0.0349 & 0.8499 \\
+Ridge (alpha=1000) & 0.4085 & 0.0060 & 0.4087 & 0.0060 & 0.8172 \\
+Lasso (alpha=0.01) & 0.7031 & 0.1713 & 0.0965 & 0.1731 & 0.7996 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

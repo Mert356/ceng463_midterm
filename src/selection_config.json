@@ -1,0 +1,29 @@
+{
+  "_comment": "Multi-criteria selection configuration. FROZEN before the test set is opened. Ratings are ordinal judgements on a 1-5 scale (5 = best); they must be justified in the report (Section 7). Weights must sum to 1.",
+  "weights": {
+    "predictive_performance": 0.40,
+    "robustness": 0.20,
+    "interpretability": 0.15,
+    "cost": 0.15,
+    "implementation_simplicity": 0.10
+  },
+  "interpretability_rating": {
+    "logreg": 5,
+    "nb": 4,
+    "knn": 2,
+    "dt": 3,
+    "rf": 2,
+    "ada": 2,
+    "gb": 2
+  },
+  "implementation_simplicity_rating": {
+    "logreg": 5,
+    "nb": 4,
+    "knn": 4,
+    "dt": 5,
+    "rf": 4,
+    "ada": 3,
+    "gb": 3
+  },
+  "selection_rule": "Choose the candidate with the highest weighted score of min-max normalised criteria under the base weights; ties broken by higher validation macro-F1."
+}

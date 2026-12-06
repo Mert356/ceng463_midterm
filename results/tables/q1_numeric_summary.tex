@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Numeric features of the raw Adult data: location, spread, skewness, share of zeros and number of 1.5$\times$IQR outliers.}
+\label{tab:q1_numeric_summary}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrrrr}
+\toprule
+feature & mean & std & min & median & max & skew & \% zeros & IQR outliers \\
+\midrule
+age & 38.64 & 13.71 & 17 & 37.00 & 90 & 0.56 & 0.00 & 216 \\
+fnlwgt & 189664.13 & 105604.03 & 12285 & 178144.50 & 1490400 & 1.44 & 0.00 & 1453 \\
+education\_num & 10.08 & 2.57 & 1 & 10.00 & 16 & -0.32 & 0.00 & 1794 \\
+capital\_gain & 1079.07 & 7452.02 & 0 & 0.00 & 99999 & 11.89 & 91.74 & 4035 \\
+capital\_loss & 87.50 & 403.00 & 0 & 0.00 & 4356 & 4.57 & 95.33 & 2282 \\
+hours\_per\_week & 40.42 & 12.39 & 1 & 40.00 & 99 & 0.24 & 0.00 & 13496 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

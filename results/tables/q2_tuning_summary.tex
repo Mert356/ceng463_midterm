@@ -1,0 +1,19 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Hyper-parameter search summary (selection metric: mean 5-fold CV macro-F1 on the training partition).}
+\label{tab:q2_tuning_summary}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrp{5.2cm}rrrr}
+\toprule
+model & grid size & best params & CV macro-F1 & CV std & CV ROC-AUC & search time (s) \\
+\midrule
+Dummy (majority) & 1 & strategy=most\_frequent & 0.4320 & 0.0000 & 0.5000 & 0.0000 \\
+Logistic Regression & 12 & C=1.0, class\_weight=None & 0.7756 & 0.0077 & 0.9008 & 3.1035 \\
+Categorical NB & 35 & alpha=0.1, n\_bins=40 & 0.7762 & 0.0044 & 0.9026 & 3.8342 \\
+Gaussian NB & 6 & var\_smoothing=0.3 & 0.7462 & 0.0056 & 0.8749 & 0.8341 \\
+k-NN & 24 & n\_neighbors=31, p=2, weights=uniform & 0.7867 & 0.0076 & 0.8990 & 305.5092 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

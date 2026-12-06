@@ -1,0 +1,5 @@
+model,Spearman rank corr. (built-in vs permutation),top-3 built-in,top-3 permutation
+Decision Tree,0.9370629370629372,"relationship, education_num, capital_gain","relationship, education_num, capital_gain"
+Random Forest,0.9510489510489512,"capital_gain, relationship, education_num","education_num, capital_gain, relationship"
+AdaBoost,0.8671328671328673,"capital_gain, capital_loss, age","relationship, capital_gain, education_num"
+Gradient Boosting,0.9510489510489512,"relationship, capital_gain, education_num","capital_gain, relationship, education_num"

@@ -1,0 +1,19 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Tree models vs. the strongest non-tree classifier of Q2 (by CV macro-F1). Fitted on the training partition, evaluated on validation. Times: single core, median of repeated runs, including preprocessing.}
+\label{tab:q4_comparison}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+model & train macro-F1 & val macro-F1 & val accuracy & val ROC-AUC & train time (s) & inference (ms / 1k rows) \\
+\midrule
+Decision Tree & 0.8179 & 0.8004 & 0.8630 & 0.9056 & 0.1222 & 0.6325 \\
+Random Forest & 0.8721 & 0.8002 & 0.8648 & 0.9192 & 1.5813 & 12.0016 \\
+AdaBoost & 0.8150 & 0.8047 & 0.8653 & 0.9220 & 7.7542 & 11.5127 \\
+Gradient Boosting & 0.8379 & 0.8163 & 0.8728 & 0.9281 & 7.4618 & 3.7455 \\
+k-NN (Q2 reference) & 0.7961 & 0.7847 & 0.8486 & 0.8980 & 0.0673 & 29.3364 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

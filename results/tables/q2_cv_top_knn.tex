@@ -1,0 +1,19 @@
+\begin{table}[H]
+\centering
+\small
+\caption{k-NN: five best configurations of the grid (24 configurations, 5-fold stratified CV on the training partition).}
+\label{tab:q2_cv_top_knn}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{rrlrrrrrr}
+\toprule
+n\_neighbors & p & weights & mean\_test\_f1\_macro & std\_test\_f1\_macro & mean\_train\_f1\_macro & mean\_test\_roc\_auc & mean\_test\_accuracy & mean\_fit\_time \\
+\midrule
+31 & 2 & uniform & 0.7867 & 0.0076 & 0.7968 & 0.8990 & 0.8492 & 0.0866 \\
+51 & 2 & uniform & 0.7862 & 0.0082 & 0.7920 & 0.9005 & 0.8493 & 0.0891 \\
+31 & 1 & uniform & 0.7852 & 0.0094 & 0.7957 & 0.8986 & 0.8488 & 0.0777 \\
+51 & 1 & uniform & 0.7835 & 0.0084 & 0.7902 & 0.9007 & 0.8489 & 0.0986 \\
+101 & 2 & uniform & 0.7824 & 0.0091 & 0.7864 & 0.9011 & 0.8469 & 0.0837 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

@@ -1,0 +1,22 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Categorical features: cardinality, rare levels, missing values and association with the target (Cram\'er's V).}
+\label{tab:q1_categorical_summary}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrlrr}
+\toprule
+feature & levels & levels <20 rows & rarest level & missing & Cramer's V with target \\
+\midrule
+workclass & 8 & 1 & Never-worked (10) & 2799 & 0.182 \\
+education & 16 & 0 & Preschool (83) & 0 & 0.366 \\
+marital\_status & 7 & 0 & Married-AF-spouse (37) & 0 & 0.448 \\
+occupation & 14 & 1 & Armed-Forces (15) & 2809 & 0.350 \\
+relationship & 6 & 0 & Other-relative (1506) & 0 & 0.454 \\
+race & 5 & 0 & Other (406) & 0 & 0.100 \\
+sex & 2 & 0 & Female (16192) & 0 & 0.215 \\
+native\_country & 41 & 2 & Holand-Netherlands (1) & 857 & 0.096 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

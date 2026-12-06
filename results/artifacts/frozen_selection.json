@@ -1,0 +1,100 @@
+{
+  "frozen_at": "2026-12-02T11:30:24",
+  "candidates": [
+    "logreg",
+    "nb",
+    "knn",
+    "dt",
+    "rf",
+    "ada",
+    "gb"
+  ],
+  "hyperparameters": {
+    "logreg": {
+      "clf__C": 1.0,
+      "clf__class_weight": null
+    },
+    "nb": {
+      "clf__alpha": 0.1,
+      "prep__num__kbins__n_bins": 40
+    },
+    "knn": {
+      "clf__n_neighbors": 31,
+      "clf__p": 2,
+      "clf__weights": "uniform"
+    },
+    "dt": {
+      "clf__ccp_alpha": 0.0001,
+      "clf__criterion": "gini",
+      "clf__max_depth": null,
+      "clf__min_samples_leaf": 1
+    },
+    "rf": {
+      "clf__n_estimators": 200,
+      "clf__max_depth": 16,
+      "clf__max_features": "sqrt"
+    },
+    "ada": {
+      "clf__n_estimators": 740,
+      "clf__learning_rate": 1.0,
+      "clf__estimator__max_depth": 3
+    },
+    "gb": {
+      "clf__n_estimators": 740,
+      "clf__learning_rate": 0.1,
+      "clf__max_depth": 3
+    }
+  },
+  "fitted_on": "training partition only (no refit before test evaluation)",
+  "decision_threshold": 0.5,
+  "selection_config": {
+    "_comment": "Multi-criteria selection configuration. FROZEN before the test set is opened. Ratings are ordinal judgements on a 1-5 scale (5 = best); they must be justified in the report (Section 7). Weights must sum to 1.",
+    "weights": {
+      "predictive_performance": 0.4,
+      "robustness": 0.2,
+      "interpretability": 0.15,
+      "cost": 0.15,
+      "implementation_simplicity": 0.1
+    },
+    "interpretability_rating": {
+      "logreg": 5,
+      "nb": 4,
+      "knn": 2,
+      "dt": 3,
+      "rf": 2,
+      "ada": 2,
+      "gb": 2
+    },
+    "implementation_simplicity_rating": {
+      "logreg": 5,
+      "nb": 4,
+      "knn": 4,
+      "dt": 5,
+      "rf": 4,
+      "ada": 3,
+      "gb": 3
+    },
+    "selection_rule": "Choose the candidate with the highest weighted score of min-max normalised criteria under the base weights; ties broken by higher validation macro-F1."
+  },
+  "base_weighted_scores": {
+    "logreg": 0.385636,
+    "nb": 0.530831,
+    "knn": 0.479461,
+    "dt": 0.676712,
+    "rf": 0.430239,
+    "ada": 0.364386,
+    "gb": 0.411307
+  },
+  "selected_model": "dt",
+  "models_file": "q5_frozen_models.joblib",
+  "models_sha256": "5c41db210e89d6072522bb40c9027dcd23238c5c80f9891b687e72adb49b7ff6",
+  "validation_macro_f1": {
+    "logreg": 0.773371,
+    "nb": 0.77668,
+    "knn": 0.784652,
+    "dt": 0.800434,
+    "rf": 0.800227,
+    "ada": 0.804682,
+    "gb": 0.816292
+  }
+}

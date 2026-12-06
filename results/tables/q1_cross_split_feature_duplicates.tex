@@ -1,0 +1,17 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Identical feature vectors across partitions after cleaning (different people, same recorded attributes).}
+\label{tab:q1_cross_split_feature_duplicates}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{p{9cm}rr}
+\toprule
+quantity & value & \% of val \\
+\midrule
+validation rows whose feature vector also occurs in train & 1762.00 & 18.06 \\
+distinct train feature vectors with both labels & 525.00 & -- \\
+\% of those val twins whose label disagrees with the train-twin majority & -- & 22.36 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

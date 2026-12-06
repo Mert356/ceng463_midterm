@@ -1,0 +1,3 @@
+model,mean resid. capped rows (k$),mean resid. other rows (k$),resid. SD lowest pred. quintile (k$),resid. SD highest pred. quintile (k$),# predictions < 0,# predictions > 5
+OLS,106.04647268509915,-4.957561554329901,49.95640041564187,88.78798435916013,16,39
+Random Forest,75.82317428921648,-5.334875767074366,23.55648216356511,66.82170314782343,0,0

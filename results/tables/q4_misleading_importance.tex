@@ -1,0 +1,22 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Demonstration (unlimited-depth RF, 200 trees): adding the sampling weight fnlwgt, two pure-noise columns and an exact copy of education\_num. 'Without extras' = same RF on the original 12 features.}
+\label{tab:q4_misleading_importance}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+feature & impurity rank (of 16) & impurity importance & permutation importance & without extras: impurity & without extras: permutation \\
+\midrule
+fnlwgt & 5 & 0.0940 & -0.0018 & -- & -- \\
+noise\_gauss & 6 & 0.0933 & -0.0017 & -- & -- \\
+noise\_id & 4 & 0.0941 & -0.0010 & -- & -- \\
+education\_num & 10 & 0.0602 & 0.0121 & 0.1357 & 0.0469 \\
+education\_num\_copy & 8 & 0.0677 & 0.0180 & -- & -- \\
+age & 3 & 0.0992 & 0.0273 & 0.2132 & 0.0276 \\
+capital\_gain & 2 & 0.1096 & 0.0589 & 0.1291 & 0.0584 \\
+relationship & 1 & 0.1099 & 0.0540 & 0.1181 & 0.0474 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

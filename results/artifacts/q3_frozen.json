@@ -1,0 +1,12 @@
+{
+  "frozen_models": [
+    "Dummy (mean)",
+    "OLS",
+    "Ridge",
+    "Lasso",
+    "Poly-2 Ridge",
+    "Decision Tree",
+    "Random Forest"
+  ],
+  "fitted_on": "training partition only"
+}

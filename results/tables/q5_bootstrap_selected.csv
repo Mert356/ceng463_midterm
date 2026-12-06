@@ -1,0 +1,4 @@
+model A (selected),model B,role of B,observed diff (A-B),bootstrap SE,95% CI low,95% CI high,share of resamples with A >= B
+Decision Tree,Gradient Boosting,best validation macro-F1,-0.01585745773136682,0.003315416778635107,-0.022350931767984576,-0.009278546797905622,0.0
+Decision Tree,Categorical NB,MCDA runner-up,0.023754642063950504,0.005026163768690074,0.014050087074277021,0.03345742896458133,1.0
+Decision Tree,Random Forest,bagged ensemble of the same base learner,0.00020722765183334158,0.00302954506192847,-0.005654756542982359,0.0061624858052786915,0.5275

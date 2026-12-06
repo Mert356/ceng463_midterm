@@ -1,0 +1,7 @@
+{
+  "candidate": "k-NN",
+  "val_errors": 1477,
+  "errors_with_identical_train_twin": 299,
+  "errors_whose_train_twins_have_mixed_labels": 99,
+  "threshold_t_star": 0.37999999999999995
+}

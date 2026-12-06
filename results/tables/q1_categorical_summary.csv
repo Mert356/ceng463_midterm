@@ -1,0 +1,9 @@
+feature,levels,levels <20 rows,rarest level,missing,Cramer's V with target
+workclass,8,1,Never-worked (10),2799,0.18160076368356623
+education,16,0,Preschool (83),0,0.3658683488509228
+marital_status,7,0,Married-AF-spouse (37),0,0.4483022183099439
+occupation,14,1,Armed-Forces (15),2809,0.3500005514127936
+relationship,6,0,Other-relative (1506),0,0.4544868985792051
+race,5,0,Other (406),0,0.09985722238766276
+sex,2,0,Female (16192),0,0.214628034563928
+native_country,41,2,Holand-Netherlands (1),857,0.09622379603387875

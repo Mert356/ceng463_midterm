@@ -1,0 +1,21 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Q3 final single evaluation of the frozen regression models on the California Housing test partition (n = 4128).}
+\label{tab:q3_test}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lllr}
+\toprule
+model & test MAE (\$) & test RMSE (\$) & test R2 \\
+\midrule
+Dummy (mean) & 90,903 & 114,878 & -0.0000 \\
+OLS & 53,511 & 74,742 & 0.5767 \\
+Ridge & 53,511 & 74,742 & 0.5767 \\
+Lasso & 53,698 & 74,383 & 0.5807 \\
+Poly-2 Ridge & 56,609 & 436,380 & -13.4298 \\
+Decision Tree & 40,896 & 60,115 & 0.7262 \\
+Random Forest & 34,177 & 50,435 & 0.8073 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

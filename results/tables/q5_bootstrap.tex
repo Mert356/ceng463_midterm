@@ -1,0 +1,16 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Paired bootstrap of the validation macro-F1 difference (10000 resamples of validation rows; the same resampled rows are used for both models in each replicate).}
+\label{tab:q5_bootstrap}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{llrrrrrrrl}
+\toprule
+model A & model B & observed diff (A-B) & bootstrap mean & bootstrap SE & 95\% CI low & 95\% CI high & share of resamples with A <= B & resamples & sampling unit \\
+\midrule
+Gradient Boosting & AdaBoost & 0.0116 & 0.0116 & 0.0026 & 0.0064 & 0.0169 & 0.0000 & 10000 & validation row \\
+Gradient Boosting & Logistic Regression & 0.0429 & 0.0429 & 0.0039 & 0.0354 & 0.0505 & 0.0000 & 10000 & validation row \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

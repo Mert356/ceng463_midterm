@@ -1,0 +1,28 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Validation macro-F1 under increasing corruption (same perturbed copies for every model). Retention = mean macro-F1 over the non-zero severities divided by clean macro-F1.}
+\label{tab:q5_robustness}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{llrrrrrrrr}
+\toprule
+scenario & model & 0.0 & 0.1 & 0.2 & 0.25 & 0.3 & 0.5 & 1.0 & retention (mean over sev.>0 / clean) \\
+\midrule
+Gaussian noise on numeric features (x train SD) & AdaBoost & 0.8047 & 0.7251 & -- & 0.7107 & -- & 0.6929 & 0.6427 & 0.8610 \\
+Gaussian noise on numeric features (x train SD) & Categorical NB & 0.7767 & 0.7762 & -- & 0.7759 & -- & 0.7568 & 0.7174 & 0.9741 \\
+Gaussian noise on numeric features (x train SD) & Decision Tree & 0.8004 & 0.7865 & -- & 0.7631 & -- & 0.7190 & 0.6438 & 0.9097 \\
+Gaussian noise on numeric features (x train SD) & Gradient Boosting & 0.8163 & 0.7371 & -- & 0.7169 & -- & 0.6855 & 0.6315 & 0.8487 \\
+Gaussian noise on numeric features (x train SD) & Logistic Regression & 0.7734 & 0.7598 & -- & 0.7518 & -- & 0.7393 & 0.7167 & 0.9593 \\
+Gaussian noise on numeric features (x train SD) & Random Forest & 0.8002 & 0.7900 & -- & 0.7709 & -- & 0.7235 & 0.6375 & 0.9128 \\
+Gaussian noise on numeric features (x train SD) & k-NN & 0.7847 & 0.7707 & -- & 0.7600 & -- & 0.7437 & 0.7093 & 0.9507 \\
+missing (MCAR, all features) & AdaBoost & 0.8047 & 0.7801 & 0.7479 & -- & 0.7131 & 0.6462 & -- & 0.8971 \\
+missing (MCAR, all features) & Categorical NB & 0.7767 & 0.7610 & 0.7423 & -- & 0.7233 & 0.6700 & -- & 0.9324 \\
+missing (MCAR, all features) & Decision Tree & 0.8004 & 0.7805 & 0.7512 & -- & 0.7311 & 0.6745 & -- & 0.9174 \\
+missing (MCAR, all features) & Gradient Boosting & 0.8163 & 0.7911 & 0.7507 & -- & 0.7136 & 0.6164 & -- & 0.8795 \\
+missing (MCAR, all features) & Logistic Regression & 0.7734 & 0.7434 & 0.7106 & -- & 0.6699 & 0.5889 & -- & 0.8769 \\
+missing (MCAR, all features) & Random Forest & 0.8002 & 0.7798 & 0.7494 & -- & 0.7178 & 0.6302 & -- & 0.8988 \\
+missing (MCAR, all features) & k-NN & 0.7847 & 0.7702 & 0.7560 & -- & 0.7290 & 0.6578 & -- & 0.9281 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

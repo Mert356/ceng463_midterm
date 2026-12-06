@@ -1,0 +1,34 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Bootstrap (200 resamples of the training partition) stability of standardised coefficients for correlated predictor pairs.}
+\label{tab:q3_bootstrap_coefs}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{llrrr}
+\toprule
+model & feature & mean coef & bootstrap SD & \% resamples coef = 0 \\
+\midrule
+OLS & MedInc & 0.8472 & 0.0187 & 0.0000 \\
+OLS & AveRooms & -0.2525 & 0.0307 & 0.0000 \\
+OLS & AveBedrms & 0.2961 & 0.0299 & 0.0000 \\
+OLS & Latitude & -0.8983 & 0.0216 & 0.0000 \\
+OLS & Longitude & -0.8736 & 0.0213 & 0.0000 \\
+Ridge(1000) & MedInc & 0.7646 & 0.0095 & 0.0000 \\
+Ridge(1000) & AveRooms & -0.1059 & 0.0128 & 0.0000 \\
+Ridge(1000) & AveBedrms & 0.1233 & 0.0120 & 0.0000 \\
+Ridge(1000) & Latitude & -0.4439 & 0.0077 & 0.0000 \\
+Ridge(1000) & Longitude & -0.4117 & 0.0084 & 0.0000 \\
+Lasso(0.05) & MedInc & 0.7437 & 0.0092 & 0.0000 \\
+Lasso(0.05) & AveRooms & 0.0000 & 0.0000 & 100.0000 \\
+Lasso(0.05) & AveBedrms & 0.0000 & 0.0000 & 99.5000 \\
+Lasso(0.05) & Latitude & -0.2475 & 0.0177 & 0.0000 \\
+Lasso(0.05) & Longitude & -0.2093 & 0.0187 & 0.0000 \\
+Lasso(CV) & MedInc & 0.8179 & 0.0175 & 0.0000 \\
+Lasso(CV) & AveRooms & -0.1867 & 0.0283 & 0.0000 \\
+Lasso(CV) & AveBedrms & 0.2285 & 0.0266 & 0.0000 \\
+Lasso(CV) & Latitude & -0.8269 & 0.0205 & 0.0000 \\
+Lasso(CV) & Longitude & -0.7983 & 0.0202 & 0.0000 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

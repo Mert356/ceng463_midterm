@@ -1,0 +1,18 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Feature profile of correct vs. misclassified validation rows (FN = true >50K predicted <=50K).}
+\label{tab:q2_error_profiles}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrrrr}
+\toprule
+group & n & mean age & mean education\_num & mean hours & \% capital\_gain>0 & \% Husband/Wife & \% female & mean P(>50K) \\
+\midrule
+TP & 1481 & 44.86 & 12.36 & 46.18 & 29.17 & 93.92 & 12.42 & 0.76 \\
+FN & 855 & 43.01 & 10.38 & 44.27 & 5.03 & 66.55 & 20.47 & 0.28 \\
+TN & 6800 & 36.25 & 9.41 & 38.11 & 2.53 & 26.75 & 41.06 & 0.10 \\
+FP & 622 & 43.89 & 11.48 & 44.61 & 17.04 & 93.57 & 14.79 & 0.66 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

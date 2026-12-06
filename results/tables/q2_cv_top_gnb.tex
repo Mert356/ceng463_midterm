@@ -1,0 +1,19 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Gaussian NB: five best configurations of the grid (6 configurations, 5-fold stratified CV on the training partition).}
+\label{tab:q2_cv_top_gnb}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{rrrrrrr}
+\toprule
+var\_smoothing & mean\_test\_f1\_macro & std\_test\_f1\_macro & mean\_train\_f1\_macro & mean\_test\_roc\_auc & mean\_test\_accuracy & mean\_fit\_time \\
+\midrule
+0.3000 & 0.7462 & 0.0056 & 0.7465 & 0.8749 & 0.7892 & 0.0766 \\
+0.0100 & 0.7297 & 0.0056 & 0.7310 & 0.8770 & 0.7634 & 0.0859 \\
+0.1000 & 0.7197 & 0.0060 & 0.7198 & 0.8824 & 0.7508 & 0.0921 \\
+0.0010 & 0.7029 & 0.0034 & 0.7056 & 0.8517 & 0.7339 & 0.0880 \\
+0.0000 & 0.6424 & 0.0102 & 0.6442 & 0.8449 & 0.6622 & 0.0889 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

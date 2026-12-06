@@ -1,0 +1,19 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Polynomial-degree complexity curve for OLS (RMSE in k\$; 5-fold CV on the training partition). The median over folds is shown because single folds explode at high degree.}
+\label{tab:q3_poly_curve}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{rrrr}
+\toprule
+degree & train RMSE & CV RMSE & CV RMSE (mean) \\
+\midrule
+1 & 71.75 & 72.41 & 74.34 \\
+2 & 64.10 & 85.42 & 102.06 \\
+3 & 57.74 & 246.60 & 20013.18 \\
+4 & 54.68 & 902.34 & 48360.56 \\
+5 & 52.11 & 2253.88 & 1036070.54 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

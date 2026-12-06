@@ -1,0 +1,23 @@
+\begin{table}[H]
+\centering
+\small
+\caption{California Housing audit (n = 20640 block groups, 8 numeric predictors, no missing values). Target in units of 100,000 USD.}
+\label{tab:q3_audit}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+feature & missing & mean & std & min & median & max & skew & IQR outliers & corr. with target \\
+\midrule
+MedInc & 0 & 3.871 & 1.900 & 0.500 & 3.535 & 15.000 & 1.647 & 681.000 & 0.688 \\
+HouseAge & 0 & 28.639 & 12.586 & 1.000 & 29.000 & 52.000 & 0.060 & 0.000 & 0.106 \\
+AveRooms & 0 & 5.429 & 2.474 & 0.846 & 5.229 & 141.909 & 20.698 & 511.000 & 0.152 \\
+AveBedrms & 0 & 1.097 & 0.474 & 0.333 & 1.049 & 34.067 & 31.317 & 1424.000 & -0.047 \\
+Population & 0 & 1425.477 & 1132.462 & 3.000 & 1166.000 & 35682.000 & 4.936 & 1196.000 & -0.025 \\
+AveOccup & 0 & 3.071 & 10.386 & 0.692 & 2.818 & 1243.333 & 97.640 & 711.000 & -0.024 \\
+Latitude & 0 & 35.632 & 2.136 & 32.540 & 34.260 & 41.950 & 0.466 & 0.000 & -0.144 \\
+Longitude & 0 & -119.570 & 2.004 & -124.350 & -118.490 & -114.310 & -0.298 & 0.000 & -0.046 \\
+MedHouseVal (target) & 0 & 2.069 & 1.154 & 0.150 & 1.797 & 5.000 & 0.978 & -- & 1.000 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

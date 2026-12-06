@@ -1,0 +1,17 @@
+{
+  "n_rows": 48842,
+  "n_cols": 15,
+  "exact_duplicate_rows": 52,
+  "duplicates_ignoring_fnlwgt": 6374,
+  "feature_vectors_with_conflicting_labels_ignoring_fnlwgt": 1029,
+  "education_is_one_to_one_with_education_num": true,
+  "rows_with_any_missing": 3620,
+  "rows_with_any_missing_pct": 7.411653904426519,
+  "occupation_missing_given_workclass_missing": 1.0,
+  "capital_gain_99999": 244,
+  "capital_gain_99999_positive_rate": 1.0,
+  "hours_99": 137,
+  "age_90": 55,
+  "positive_rate": 0.23928176569346055,
+  "corr_fnlwgt_target": -0.006338859530113225
+}

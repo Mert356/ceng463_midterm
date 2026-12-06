@@ -1,0 +1,33 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Boosting: best number of estimators (searched 10 to 800 in steps of 10) for each learning rate / base-learner depth (5-fold CV).}
+\label{tab:q4_boosting_grid}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+model & learning\_rate & base depth & best n\_estimators & CV-train macro-F1 & CV macro-F1 & CV std \\
+\midrule
+AdaBoost & 0.0500 & 1 & 800 & 0.7509 & 0.7509 & 0.0071 \\
+AdaBoost & 0.0500 & 2 & 800 & 0.7753 & 0.7741 & 0.0076 \\
+AdaBoost & 0.0500 & 3 & 780 & 0.7861 & 0.7848 & 0.0045 \\
+AdaBoost & 0.2000 & 1 & 780 & 0.7734 & 0.7731 & 0.0052 \\
+AdaBoost & 0.2000 & 2 & 800 & 0.7892 & 0.7877 & 0.0055 \\
+AdaBoost & 0.2000 & 3 & 750 & 0.7974 & 0.7958 & 0.0051 \\
+AdaBoost & 0.5000 & 1 & 790 & 0.7881 & 0.7871 & 0.0061 \\
+AdaBoost & 0.5000 & 2 & 790 & 0.7964 & 0.7927 & 0.0064 \\
+AdaBoost & 0.5000 & 3 & 720 & 0.8072 & 0.8031 & 0.0037 \\
+AdaBoost & 1.0000 & 1 & 800 & 0.7967 & 0.7958 & 0.0058 \\
+AdaBoost & 1.0000 & 2 & 750 & 0.8038 & 0.8020 & 0.0050 \\
+AdaBoost & 1.0000 & 3 & 740 & 0.8165 & 0.8127 & 0.0039 \\
+AdaBoost & 1.5000 & 1 & 800 & 0.8057 & 0.8028 & 0.0046 \\
+AdaBoost & 1.5000 & 2 & 550 & 0.8124 & 0.8066 & 0.0024 \\
+AdaBoost & 1.5000 & 3 & 690 & 0.8265 & 0.8118 & 0.0063 \\
+Gradient Boosting & 0.0300 & 3 & 800 & 0.8227 & 0.8119 & 0.0065 \\
+Gradient Boosting & 0.1000 & 3 & 740 & 0.8406 & 0.8184 & 0.0056 \\
+Gradient Boosting & 0.3000 & 3 & 190 & 0.8380 & 0.8171 & 0.0063 \\
+Gradient Boosting & 1.0000 & 3 & 50 & 0.8330 & 0.8133 & 0.0080 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

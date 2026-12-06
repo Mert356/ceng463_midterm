@@ -1,0 +1,23 @@
+{
+  "dt": {
+    "clf__ccp_alpha": 0.0001,
+    "clf__criterion": "gini",
+    "clf__max_depth": null,
+    "clf__min_samples_leaf": 1
+  },
+  "rf": {
+    "clf__n_estimators": 200,
+    "clf__max_depth": 16,
+    "clf__max_features": "sqrt"
+  },
+  "ada": {
+    "clf__n_estimators": 740,
+    "clf__learning_rate": 1.0,
+    "clf__estimator__max_depth": 3
+  },
+  "gb": {
+    "clf__n_estimators": 740,
+    "clf__learning_rate": 0.1,
+    "clf__max_depth": 3
+  }
+}

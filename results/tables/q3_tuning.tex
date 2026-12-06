@@ -1,0 +1,19 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Regression hyper-parameter search (5-fold CV on the training partition, metric RMSE).}
+\label{tab:q3_tuning}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lp{6.2cm}p{4.2cm}r}
+\toprule
+model & search space & selected & CV RMSE (k\$) \\
+\midrule
+Ridge & alpha: 29 log-spaced values in [1e-3, 1e4] & alpha=0.001 & 74.34 \\
+Lasso & alpha: 26 log-spaced values in [1e-5, 1] & alpha=0.00631 & 74.13 \\
+Poly-2 Ridge & degree 2 + alpha as Ridge & alpha=3.162 & 69.71 \\
+Decision Tree & max\_depth \{4,...,15,None\} x min\_samples\_leaf \{1,5,10,20,50\} & max\_depth=None, min\_samples\_leaf=20 & 62.36 \\
+Random Forest & 200 trees; max\_features \{0.33,0.5,1.0\} x min\_samples\_leaf \{1,3,10\} & max\_features=0.33, min\_samples\_leaf=1 & 50.26 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

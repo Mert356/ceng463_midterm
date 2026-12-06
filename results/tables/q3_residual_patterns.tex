@@ -1,0 +1,16 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Residual patterns on the validation partition (204 rows with capped target).}
+\label{tab:q3_residual_patterns}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+model & mean resid. capped rows (k\$) & mean resid. other rows (k\$) & resid. SD lowest pred. quintile (k\$) & resid. SD highest pred. quintile (k\$) & \# predictions < 0 & \# predictions > 5 \\
+\midrule
+OLS & 106.05 & -4.96 & 49.96 & 88.79 & 16 & 39 \\
+Random Forest & 75.82 & -5.33 & 23.56 & 66.82 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

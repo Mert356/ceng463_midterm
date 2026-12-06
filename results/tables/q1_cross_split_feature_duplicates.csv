@@ -1,0 +1,4 @@
+quantity,value,% of val
+validation rows whose feature vector also occurs in train,1762.0,18.056978889116625
+distinct train feature vectors with both labels,525.0,
+% of those val twins whose label disagrees with the train-twin majority,,22.36095346197503

@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Most strongly correlated predictor pairs (whole dataset, label-free statistic).}
+\label{tab:q3_high_corr_pairs}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{llr}
+\toprule
+feature A & feature B & Pearson r \\
+\midrule
+Latitude & Longitude & -0.925 \\
+AveRooms & AveBedrms & 0.848 \\
+MedInc & AveRooms & 0.327 \\
+HouseAge & Population & -0.296 \\
+HouseAge & AveRooms & -0.153 \\
+MedInc & HouseAge & -0.119 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

@@ -1,0 +1,19 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Logistic Regression: five best configurations of the grid (12 configurations, 5-fold stratified CV on the training partition).}
+\label{tab:q2_cv_top_logreg}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{rlrrrrrr}
+\toprule
+C & class\_weight & mean\_test\_f1\_macro & std\_test\_f1\_macro & mean\_train\_f1\_macro & mean\_test\_roc\_auc & mean\_test\_accuracy & mean\_fit\_time \\
+\midrule
+1.0000 & -- & 0.7756 & 0.0077 & 0.7770 & 0.9008 & 0.8463 & 0.2056 \\
+100.0000 & -- & 0.7754 & 0.0074 & 0.7772 & 0.9006 & 0.8462 & 0.2217 \\
+10.0000 & -- & 0.7753 & 0.0071 & 0.7771 & 0.9007 & 0.8461 & 0.1910 \\
+0.1000 & -- & 0.7751 & 0.0073 & 0.7755 & 0.9011 & 0.8466 & 0.1763 \\
+0.0100 & -- & 0.7672 & 0.0055 & 0.7677 & 0.8997 & 0.8441 & 0.1136 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

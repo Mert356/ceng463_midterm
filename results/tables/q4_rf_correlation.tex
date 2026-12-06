@@ -1,0 +1,19 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Effect of random feature sub-sampling (unlimited depth, 200 trees) on the correlation between trees' validation predictions, single-tree vs. ensemble quality and prediction variance. max\_features = 12 of 12 is pure bagging.}
+\label{tab:q4_rf_correlation}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrrr}
+\toprule
+max\_features & mean pairwise tree corr. & mean single-tree macro-F1 & mean single-tree AUC & ensemble macro-F1 & ensemble AUC & mean across-tree variance & train macro-F1 \\
+\midrule
+1 (1 of 12) & 0.5434 & 0.7376 & 0.7491 & 0.7892 & 0.8972 & 0.0800 & 0.9693 \\
+2 (2 of 12) & 0.5690 & 0.7449 & 0.7578 & 0.7885 & 0.9006 & 0.0759 & 0.9693 \\
+sqrt (3 of 12) & 0.5798 & 0.7485 & 0.7619 & 0.7880 & 0.9003 & 0.0743 & 0.9693 \\
+6 (6 of 12) & 0.5895 & 0.7479 & 0.7625 & 0.7880 & 0.8981 & 0.0729 & 0.9693 \\
+1.0 (12 of 12) & 0.5929 & 0.7461 & 0.7616 & 0.7860 & 0.8942 & 0.0727 & 0.9693 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

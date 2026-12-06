@@ -1,0 +1,21 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Training vs. validation metrics. MAE and RMSE in US dollars (target $\times$ 100,000); R$^2$ unitless.}
+\label{tab:q3_val_metrics}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lllrllr}
+\toprule
+model & train MAE (\$) & train RMSE (\$) & train R2 & val MAE (\$) & val RMSE (\$) & val R2 \\
+\midrule
+Dummy (mean) & 91,203 & 115,446 & 0.000 & 91,423 & 115,745 & -0.000 \\
+OLS & 52,664 & 71,817 & 0.613 & 52,813 & 72,669 & 0.606 \\
+Ridge & 52,664 & 71,817 & 0.613 & 52,813 & 72,669 & 0.606 \\
+Lasso & 52,767 & 71,954 & 0.612 & 52,952 & 72,673 & 0.606 \\
+Poly-2 Ridge & 48,323 & 66,342 & 0.670 & 48,848 & 70,778 & 0.626 \\
+Decision Tree & 32,791 & 49,680 & 0.815 & 40,525 & 60,596 & 0.726 \\
+Random Forest & 12,341 & 18,429 & 0.975 & 33,938 & 49,917 & 0.814 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

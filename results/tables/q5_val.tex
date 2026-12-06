@@ -1,0 +1,21 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Finalized candidates on the validation partition (fitted on the training partition; single-core timings).}
+\label{tab:q5_val}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+model & val macro-F1 & val accuracy & val ROC-AUC & val PR-AUC & train time (s) & inference (ms / 1k rows) \\
+\midrule
+Logistic Regression & 0.7734 & 0.8460 & 0.8985 & 0.7400 & 0.1108 & 0.7898 \\
+Categorical NB & 0.7767 & 0.8200 & 0.8996 & 0.7544 & 0.0700 & 0.7834 \\
+k-NN & 0.7847 & 0.8486 & 0.8980 & 0.7381 & 0.0670 & 31.2987 \\
+Decision Tree & 0.8004 & 0.8630 & 0.9056 & 0.7799 & 0.1392 & 0.6914 \\
+Random Forest & 0.8002 & 0.8648 & 0.9192 & 0.8127 & 1.6234 & 12.3391 \\
+AdaBoost & 0.8047 & 0.8653 & 0.9220 & 0.8167 & 8.2036 & 11.3504 \\
+Gradient Boosting & 0.8163 & 0.8728 & 0.9281 & 0.8297 & 7.7240 & 3.7911 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

@@ -1,0 +1,8 @@
+feature,train levels,rare train levels (<20),val rows in rare levels,val levels unseen in train,val rows missing
+workclass,8,2,7,0,551
+marital_status,7,0,0,0,0
+occupation,14,1,2,0,554
+relationship,6,0,0,0,0
+race,5,0,0,0,0
+sex,2,0,0,0,0
+native_country,40,9,48,1,180

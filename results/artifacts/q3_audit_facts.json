@@ -1,0 +1,9 @@
+{
+  "n": 20640,
+  "target_capped_at_5.00001": 992,
+  "target_capped_pct": 4.8062015503875966,
+  "houseage_capped_at_52": 1273,
+  "aveoccup_gt_10": 37,
+  "averooms_gt_20": 69,
+  "target_skew": 0.9777632739098341
+}

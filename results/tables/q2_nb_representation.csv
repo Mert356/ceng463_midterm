@@ -1,0 +1,3 @@
+NB variant / representation,best params,CV macro-F1,CV ROC-AUC
+CategoricalNB on quantile-binned numerics + ordinal categories,"alpha=0.1, n_bins=40",0.7762051488250513,0.902582443536377
+GaussianNB on standardised numerics + one-hot categories,var_smoothing=0.3,0.7461860842476519,0.874934458417361

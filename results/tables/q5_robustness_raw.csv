@@ -1,0 +1,295 @@
+scenario,severity,rep,model,key,macro_f1,roc_auc
+"missing (MCAR, all features)",0.0,0,Logistic Regression,logreg,0.7733714584253876,0.8985226031088619
+"missing (MCAR, all features)",0.0,0,Categorical NB,nb,0.7766796730354553,0.8996227431959042
+"missing (MCAR, all features)",0.0,0,k-NN,knn,0.7846518083345473,0.8979630451213164
+"missing (MCAR, all features)",0.0,0,Decision Tree,dt,0.8004343150994058,0.9056278042786532
+"missing (MCAR, all features)",0.0,0,Random Forest,rf,0.8002270874475724,0.9191538922603294
+"missing (MCAR, all features)",0.0,0,AdaBoost,ada,0.8046816048082829,0.921979828804037
+"missing (MCAR, all features)",0.0,0,Gradient Boosting,gb,0.8162917728307726,0.928108088965423
+"missing (MCAR, all features)",0.1,0,Logistic Regression,logreg,0.7382170847634576,0.8791364263684787
+"missing (MCAR, all features)",0.1,0,Categorical NB,nb,0.7598161258570826,0.8863230681277063
+"missing (MCAR, all features)",0.1,0,k-NN,knn,0.7698302622019682,0.890190284899023
+"missing (MCAR, all features)",0.1,0,Decision Tree,dt,0.7798999029121905,0.8862531918712602
+"missing (MCAR, all features)",0.1,0,Random Forest,rf,0.7788392959846279,0.904928407262009
+"missing (MCAR, all features)",0.1,0,AdaBoost,ada,0.7836688239172622,0.903014091990491
+"missing (MCAR, all features)",0.1,0,Gradient Boosting,gb,0.7947102208301342,0.9141906593411664
+"missing (MCAR, all features)",0.1,1,Logistic Regression,logreg,0.7461101819669205,0.882241983292913
+"missing (MCAR, all features)",0.1,1,Categorical NB,nb,0.7626820570967621,0.8887336692007841
+"missing (MCAR, all features)",0.1,1,k-NN,knn,0.7732081857108122,0.8896815119249325
+"missing (MCAR, all features)",0.1,1,Decision Tree,dt,0.7792035277651986,0.886540483355666
+"missing (MCAR, all features)",0.1,1,Random Forest,rf,0.7803976978684752,0.9043408180234255
+"missing (MCAR, all features)",0.1,1,AdaBoost,ada,0.7792072477552632,0.9043096433502029
+"missing (MCAR, all features)",0.1,1,Gradient Boosting,gb,0.7859890932138873,0.9128449574201837
+"missing (MCAR, all features)",0.1,2,Logistic Regression,logreg,0.7396964196833999,0.8779070599070516
+"missing (MCAR, all features)",0.1,2,Categorical NB,nb,0.7614062902139054,0.8857457166402734
+"missing (MCAR, all features)",0.1,2,k-NN,knn,0.7721152764531827,0.8892402215922304
+"missing (MCAR, all features)",0.1,2,Decision Tree,dt,0.7835401737060821,0.8854378631373592
+"missing (MCAR, all features)",0.1,2,Random Forest,rf,0.7779497098646035,0.9041632867668501
+"missing (MCAR, all features)",0.1,2,AdaBoost,ada,0.776735322171001,0.9018109111010214
+"missing (MCAR, all features)",0.1,2,Gradient Boosting,gb,0.7927100510394394,0.9137234141463919
+"missing (MCAR, all features)",0.1,3,Logistic Regression,logreg,0.7477066274006552,0.8784169287530961
+"missing (MCAR, all features)",0.1,3,Categorical NB,nb,0.7613581842087356,0.887332366197495
+"missing (MCAR, all features)",0.1,3,k-NN,knn,0.7688106509421879,0.8887120689877925
+"missing (MCAR, all features)",0.1,3,Decision Tree,dt,0.7824340188023059,0.889762923675633
+"missing (MCAR, all features)",0.1,3,Random Forest,rf,0.7841015680264231,0.9064459592086466
+"missing (MCAR, all features)",0.1,3,AdaBoost,ada,0.7820939937139306,0.9022517976914246
+"missing (MCAR, all features)",0.1,3,Gradient Boosting,gb,0.7924645197126059,0.9139770219875748
+"missing (MCAR, all features)",0.1,4,Logistic Regression,logreg,0.745439476170882,0.8812170257896739
+"missing (MCAR, all features)",0.1,4,Categorical NB,nb,0.759708302774782,0.8886605918446824
+"missing (MCAR, all features)",0.1,4,k-NN,knn,0.7668432993943486,0.8907336931946122
+"missing (MCAR, all features)",0.1,4,Decision Tree,dt,0.7772989830831042,0.8882881395739435
+"missing (MCAR, all features)",0.1,4,Random Forest,rf,0.7776520064290124,0.9059492408260522
+"missing (MCAR, all features)",0.1,4,AdaBoost,ada,0.7789844802198067,0.904058313769135
+"missing (MCAR, all features)",0.1,4,Gradient Boosting,gb,0.7897136446399491,0.9148191419068817
+"missing (MCAR, all features)",0.2,0,Logistic Regression,logreg,0.7056167901357653,0.8565456604854874
+"missing (MCAR, all features)",0.2,0,Categorical NB,nb,0.7404123430341927,0.8714548253895307
+"missing (MCAR, all features)",0.2,0,k-NN,knn,0.7590597025114993,0.88184259564309
+"missing (MCAR, all features)",0.2,0,Decision Tree,dt,0.7515092640886429,0.8660197619166269
+"missing (MCAR, all features)",0.2,0,Random Forest,rf,0.7491180235157745,0.8878466185313563
+"missing (MCAR, all features)",0.2,0,AdaBoost,ada,0.7488033084754331,0.8823343249244194
+"missing (MCAR, all features)",0.2,0,Gradient Boosting,gb,0.7512100118539502,0.8972359052409904
+"missing (MCAR, all features)",0.2,1,Logistic Regression,logreg,0.7145574900581484,0.8624206588705181
+"missing (MCAR, all features)",0.2,1,Categorical NB,nb,0.7432155430888261,0.8725070931754169
+"missing (MCAR, all features)",0.2,1,k-NN,knn,0.7584624025007806,0.8824788358286915
+"missing (MCAR, all features)",0.2,1,Decision Tree,dt,0.7523385267782547,0.8664500646910517
+"missing (MCAR, all features)",0.2,1,Random Forest,rf,0.7525726087213076,0.8899982765971584
+"missing (MCAR, all features)",0.2,1,AdaBoost,ada,0.7512404700378323,0.8841315837679908
+"missing (MCAR, all features)",0.2,1,Gradient Boosting,gb,0.7505759684140784,0.8970382445469413
+"missing (MCAR, all features)",0.2,2,Logistic Regression,logreg,0.7112163361941404,0.8626107638158307
+"missing (MCAR, all features)",0.2,2,Categorical NB,nb,0.7461292053529326,0.8759545621495516
+"missing (MCAR, all features)",0.2,2,k-NN,knn,0.7516022964308342,0.879534112532899
+"missing (MCAR, all features)",0.2,2,Decision Tree,dt,0.7505929490386039,0.8665442231629032
+"missing (MCAR, all features)",0.2,2,Random Forest,rf,0.748360479810628,0.8893342935478751
+"missing (MCAR, all features)",0.2,2,AdaBoost,ada,0.7463161507024532,0.8840384923293578
+"missing (MCAR, all features)",0.2,2,Gradient Boosting,gb,0.7512974701807973,0.8960915265334825
+"missing (MCAR, all features)",0.2,3,Logistic Regression,logreg,0.7132695270352412,0.863029848322093
+"missing (MCAR, all features)",0.2,3,Categorical NB,nb,0.7410003289488953,0.8720005696227062
+"missing (MCAR, all features)",0.2,3,k-NN,knn,0.7573713281058942,0.880385432008874
+"missing (MCAR, all features)",0.2,3,Decision Tree,dt,0.7498976761343443,0.8634315142320316
+"missing (MCAR, all features)",0.2,3,Random Forest,rf,0.752720663019276,0.8861882758773436
+"missing (MCAR, all features)",0.2,3,AdaBoost,ada,0.7495071425175166,0.881461347557982
+"missing (MCAR, all features)",0.2,3,Gradient Boosting,gb,0.755580137556406,0.8957889505191895
+"missing (MCAR, all features)",0.2,4,Logistic Regression,logreg,0.7083810281920868,0.8603009541238008
+"missing (MCAR, all features)",0.2,4,Categorical NB,nb,0.7405262100479695,0.8706199151541328
+"missing (MCAR, all features)",0.2,4,k-NN,knn,0.7536295245632556,0.8803474513940415
+"missing (MCAR, all features)",0.2,4,Decision Tree,dt,0.751691305188021,0.8652267255253726
+"missing (MCAR, all features)",0.2,4,Random Forest,rf,0.7441949218673793,0.8877729067230706
+"missing (MCAR, all features)",0.2,4,AdaBoost,ada,0.7438393333417337,0.8826501955958407
+"missing (MCAR, all features)",0.2,4,Gradient Boosting,gb,0.7449017723422955,0.8949075522419465
+"missing (MCAR, all features)",0.3,0,Logistic Regression,logreg,0.6649360001263791,0.8390004332731642
+"missing (MCAR, all features)",0.3,0,Categorical NB,nb,0.7198005348655245,0.8550217640170098
+"missing (MCAR, all features)",0.3,0,k-NN,knn,0.733436503473333,0.8674755989690037
+"missing (MCAR, all features)",0.3,0,Decision Tree,dt,0.7265285464584468,0.8434548355407654
+"missing (MCAR, all features)",0.3,0,Random Forest,rf,0.7161749248552632,0.8690820318988717
+"missing (MCAR, all features)",0.3,0,AdaBoost,ada,0.7183734991979065,0.8625413778178905
+"missing (MCAR, all features)",0.3,0,Gradient Boosting,gb,0.7153897242833195,0.8794072797735721
+"missing (MCAR, all features)",0.3,1,Logistic Regression,logreg,0.6694087579436825,0.8373686799334079
+"missing (MCAR, all features)",0.3,1,Categorical NB,nb,0.7227940911222539,0.853965228098249
+"missing (MCAR, all features)",0.3,1,k-NN,knn,0.7265349427071501,0.8659850977563924
+"missing (MCAR, all features)",0.3,1,Decision Tree,dt,0.7361909493057034,0.8479070172257228
+"missing (MCAR, all features)",0.3,1,Random Forest,rf,0.7190446687870006,0.8692522381165951
+"missing (MCAR, all features)",0.3,1,AdaBoost,ada,0.7130264623205936,0.8633644641716777
+"missing (MCAR, all features)",0.3,1,Gradient Boosting,gb,0.7179548049642227,0.879961646788703
+"missing (MCAR, all features)",0.3,2,Logistic Regression,logreg,0.674939546874326,0.8457649624588874
+"missing (MCAR, all features)",0.3,2,Categorical NB,nb,0.7232558416628319,0.8539717168137673
+"missing (MCAR, all features)",0.3,2,k-NN,knn,0.7288647589500755,0.8692867869218871
+"missing (MCAR, all features)",0.3,2,Decision Tree,dt,0.7327421090078312,0.8420170226981615
+"missing (MCAR, all features)",0.3,2,Random Forest,rf,0.7188707071020413,0.8678114260454849
+"missing (MCAR, all features)",0.3,2,AdaBoost,ada,0.7176446175990925,0.8638341606589812
+"missing (MCAR, all features)",0.3,2,Gradient Boosting,gb,0.7172206727358277,0.880506093278775
+"missing (MCAR, all features)",0.3,3,Logistic Regression,logreg,0.6675885559409737,0.8448165429600263
+"missing (MCAR, all features)",0.3,3,Categorical NB,nb,0.725706049330938,0.8559046330697704
+"missing (MCAR, all features)",0.3,3,k-NN,knn,0.7262519297255473,0.8685862363558174
+"missing (MCAR, all features)",0.3,3,Decision Tree,dt,0.7305995064687887,0.8373552987600726
+"missing (MCAR, all features)",0.3,3,Random Forest,rf,0.7166511452322539,0.8668598342857038
+"missing (MCAR, all features)",0.3,3,AdaBoost,ada,0.7071588312231288,0.862767617698955
+"missing (MCAR, all features)",0.3,3,Gradient Boosting,gb,0.7101994603891071,0.8775031445757338
+"missing (MCAR, all features)",0.3,4,Logistic Regression,logreg,0.6726563235969145,0.840565280746245
+"missing (MCAR, all features)",0.3,4,Categorical NB,nb,0.7249489982989288,0.8556967346245705
+"missing (MCAR, all features)",0.3,4,k-NN,knn,0.730145075573924,0.8672008234958639
+"missing (MCAR, all features)",0.3,4,Decision Tree,dt,0.7295428523364846,0.844665399146558
+"missing (MCAR, all features)",0.3,4,Random Forest,rf,0.7180697187933578,0.8698393082579372
+"missing (MCAR, all features)",0.3,4,AdaBoost,ada,0.7092968384699678,0.8627804797750487
+"missing (MCAR, all features)",0.3,4,Gradient Boosting,gb,0.70712725224368,0.8794437896128873
+"missing (MCAR, all features)",0.5,0,Logistic Regression,logreg,0.5945003726625883,0.7929322834187883
+"missing (MCAR, all features)",0.5,0,Categorical NB,nb,0.6634399312564221,0.8076577744155656
+"missing (MCAR, all features)",0.5,0,k-NN,knn,0.6633085802663939,0.8279800276759579
+"missing (MCAR, all features)",0.5,0,Decision Tree,dt,0.6798922432409087,0.7909817178565759
+"missing (MCAR, all features)",0.5,0,Random Forest,rf,0.6353923643161847,0.8186794489171401
+"missing (MCAR, all features)",0.5,0,AdaBoost,ada,0.6514892935510207,0.8180898121283263
+"missing (MCAR, all features)",0.5,0,Gradient Boosting,gb,0.6196430812057202,0.8332575162973463
+"missing (MCAR, all features)",0.5,1,Logistic Regression,logreg,0.5869660005360423,0.7933979713218384
+"missing (MCAR, all features)",0.5,1,Categorical NB,nb,0.6707371915932194,0.8119462385983175
+"missing (MCAR, all features)",0.5,1,k-NN,knn,0.6558020901237396,0.8290426485679376
+"missing (MCAR, all features)",0.5,1,Decision Tree,dt,0.6758095443844055,0.7927176943869207
+"missing (MCAR, all features)",0.5,1,Random Forest,rf,0.625718503560676,0.8200351290406529
+"missing (MCAR, all features)",0.5,1,AdaBoost,ada,0.6381400598417442,0.808005713761014
+"missing (MCAR, all features)",0.5,1,Gradient Boosting,gb,0.6105315087510537,0.8314533938346936
+"missing (MCAR, all features)",0.5,2,Logistic Regression,logreg,0.5937279234994695,0.7974434691568569
+"missing (MCAR, all features)",0.5,2,Categorical NB,nb,0.669056832395247,0.8086853850824834
+"missing (MCAR, all features)",0.5,2,k-NN,knn,0.6618144291209307,0.8294957051047791
+"missing (MCAR, all features)",0.5,2,Decision Tree,dt,0.6716508977803634,0.7841511479662462
+"missing (MCAR, all features)",0.5,2,Random Forest,rf,0.6351081676444992,0.8179293822419833
+"missing (MCAR, all features)",0.5,2,AdaBoost,ada,0.6519224920847735,0.8161967798437078
+"missing (MCAR, all features)",0.5,2,Gradient Boosting,gb,0.6235499657173232,0.8324823887609218
+"missing (MCAR, all features)",0.5,3,Logistic Regression,logreg,0.577336493514704,0.7900311931300134
+"missing (MCAR, all features)",0.5,3,Categorical NB,nb,0.6739834953726904,0.8118450434749708
+"missing (MCAR, all features)",0.5,3,k-NN,knn,0.6509626498928817,0.8262496458603263
+"missing (MCAR, all features)",0.5,3,Decision Tree,dt,0.6749000591830958,0.788021681192161
+"missing (MCAR, all features)",0.5,3,Random Forest,rf,0.6234834883409205,0.8196797204626748
+"missing (MCAR, all features)",0.5,3,AdaBoost,ada,0.6453489783327251,0.8125985131209327
+"missing (MCAR, all features)",0.5,3,Gradient Boosting,gb,0.6121086438856254,0.8297473519119389
+"missing (MCAR, all features)",0.5,4,Logistic Regression,logreg,0.591731106914918,0.7945461567424502
+"missing (MCAR, all features)",0.5,4,Categorical NB,nb,0.6730250938321387,0.8149783144243512
+"missing (MCAR, all features)",0.5,4,k-NN,knn,0.6570002837706708,0.8253677573245775
+"missing (MCAR, all features)",0.5,4,Decision Tree,dt,0.6700881748350103,0.7851574179687932
+"missing (MCAR, all features)",0.5,4,Random Forest,rf,0.6311472311472311,0.8161239331974913
+"missing (MCAR, all features)",0.5,4,AdaBoost,ada,0.6440957258532081,0.8088332124413535
+"missing (MCAR, all features)",0.5,4,Gradient Boosting,gb,0.6163261767731715,0.8280109428005595
+Gaussian noise on numeric features (x train SD),0.0,0,Logistic Regression,logreg,0.7733714584253876,0.8985226031088619
+Gaussian noise on numeric features (x train SD),0.0,0,Categorical NB,nb,0.7766796730354553,0.8996227431959042
+Gaussian noise on numeric features (x train SD),0.0,0,k-NN,knn,0.7846518083345473,0.8979630451213164
+Gaussian noise on numeric features (x train SD),0.0,0,Decision Tree,dt,0.8004343150994058,0.9056278042786532
+Gaussian noise on numeric features (x train SD),0.0,0,Random Forest,rf,0.8002270874475724,0.9191538922603294
+Gaussian noise on numeric features (x train SD),0.0,0,AdaBoost,ada,0.8046816048082829,0.921979828804037
+Gaussian noise on numeric features (x train SD),0.0,0,Gradient Boosting,gb,0.8162917728307726,0.928108088965423
+Gaussian noise on numeric features (x train SD),0.1,0,Logistic Regression,logreg,0.7624311181827529,0.8845347204534463
+Gaussian noise on numeric features (x train SD),0.1,0,Categorical NB,nb,0.7758951131828236,0.8966430673525211
+Gaussian noise on numeric features (x train SD),0.1,0,k-NN,knn,0.7721009812719557,0.8861989462095288
+Gaussian noise on numeric features (x train SD),0.1,0,Decision Tree,dt,0.7873984035722317,0.8882374410766954
+Gaussian noise on numeric features (x train SD),0.1,0,Random Forest,rf,0.792327751598005,0.912516368866347
+Gaussian noise on numeric features (x train SD),0.1,0,AdaBoost,ada,0.7190202933653771,0.8686599193253675
+Gaussian noise on numeric features (x train SD),0.1,0,Gradient Boosting,gb,0.7343204700124086,0.8914638034647089
+Gaussian noise on numeric features (x train SD),0.1,1,Logistic Regression,logreg,0.7578669214777755,0.8813817238088909
+Gaussian noise on numeric features (x train SD),0.1,1,Categorical NB,nb,0.774386372435153,0.8956267326312369
+Gaussian noise on numeric features (x train SD),0.1,1,k-NN,knn,0.7720741067786929,0.8854387859768996
+Gaussian noise on numeric features (x train SD),0.1,1,Decision Tree,dt,0.7854059832829549,0.8866955203984452
+Gaussian noise on numeric features (x train SD),0.1,1,Random Forest,rf,0.7891694422841989,0.9109982113062609
+Gaussian noise on numeric features (x train SD),0.1,1,AdaBoost,ada,0.7262252895875154,0.8712820525243352
+Gaussian noise on numeric features (x train SD),0.1,1,Gradient Boosting,gb,0.7370573864433356,0.8895324156616944
+Gaussian noise on numeric features (x train SD),0.1,2,Logistic Regression,logreg,0.7617696005951287,0.8836635022498829
+Gaussian noise on numeric features (x train SD),0.1,2,Categorical NB,nb,0.775516426697475,0.8961254985640617
+Gaussian noise on numeric features (x train SD),0.1,2,k-NN,knn,0.772769088340702,0.8828411945419578
+Gaussian noise on numeric features (x train SD),0.1,2,Decision Tree,dt,0.7873701624423973,0.8859558933455886
+Gaussian noise on numeric features (x train SD),0.1,2,Random Forest,rf,0.7901674481529681,0.9122406417149312
+Gaussian noise on numeric features (x train SD),0.1,2,AdaBoost,ada,0.7230606959124867,0.8683585256992356
+Gaussian noise on numeric features (x train SD),0.1,2,Gradient Boosting,gb,0.7346373815383791,0.8895633019475606
+Gaussian noise on numeric features (x train SD),0.1,3,Logistic Regression,logreg,0.7625322235356466,0.8814358829544154
+Gaussian noise on numeric features (x train SD),0.1,3,Categorical NB,nb,0.7789927327297002,0.8978948991890087
+Gaussian noise on numeric features (x train SD),0.1,3,k-NN,knn,0.7706005261656608,0.8843824519292883
+Gaussian noise on numeric features (x train SD),0.1,3,Decision Tree,dt,0.7848389481514961,0.8861519967479133
+Gaussian noise on numeric features (x train SD),0.1,3,Random Forest,rf,0.789449812831897,0.9126544775713078
+Gaussian noise on numeric features (x train SD),0.1,3,AdaBoost,ada,0.7328717653216974,0.8730794844003205
+Gaussian noise on numeric features (x train SD),0.1,3,Gradient Boosting,gb,0.741311205959545,0.8916002395230027
+Gaussian noise on numeric features (x train SD),0.1,4,Logistic Regression,logreg,0.7541947105791214,0.8779920188222353
+Gaussian noise on numeric features (x train SD),0.1,4,Categorical NB,nb,0.7763399768258414,0.8968691630399073
+Gaussian noise on numeric features (x train SD),0.1,4,k-NN,knn,0.7659818107523617,0.8806628318069567
+Gaussian noise on numeric features (x train SD),0.1,4,Decision Tree,dt,0.7876403887715429,0.8872972982949617
+Gaussian noise on numeric features (x train SD),0.1,4,Random Forest,rf,0.7890113041440283,0.9122135333034335
+Gaussian noise on numeric features (x train SD),0.1,4,AdaBoost,ada,0.7242554475715501,0.8760168538185255
+Gaussian noise on numeric features (x train SD),0.1,4,Gradient Boosting,gb,0.7383293314798433,0.8945311202256896
+Gaussian noise on numeric features (x train SD),0.25,0,Logistic Regression,logreg,0.7508504706351498,0.8767016007574667
+Gaussian noise on numeric features (x train SD),0.25,0,Categorical NB,nb,0.7707847096930251,0.8928176955866122
+Gaussian noise on numeric features (x train SD),0.25,0,k-NN,knn,0.757732608529452,0.8763952180300699
+Gaussian noise on numeric features (x train SD),0.25,0,Decision Tree,dt,0.7589206164163961,0.840876018122723
+Gaussian noise on numeric features (x train SD),0.25,0,Random Forest,rf,0.7664600805739651,0.896622303462863
+Gaussian noise on numeric features (x train SD),0.25,0,AdaBoost,ada,0.7147310502416282,0.8581880841574291
+Gaussian noise on numeric features (x train SD),0.25,0,Gradient Boosting,gb,0.7190550243866647,0.8639774891750921
+Gaussian noise on numeric features (x train SD),0.25,1,Logistic Regression,logreg,0.7530250756353436,0.8779899424332694
+Gaussian noise on numeric features (x train SD),0.25,1,Categorical NB,nb,0.7778254925497363,0.8925147158300204
+Gaussian noise on numeric features (x train SD),0.25,1,k-NN,knn,0.7621975300000028,0.8773546827646795
+Gaussian noise on numeric features (x train SD),0.25,1,Decision Tree,dt,0.760953841785419,0.8516811137196709
+Gaussian noise on numeric features (x train SD),0.25,1,Random Forest,rf,0.7733627400103789,0.8987775952093554
+Gaussian noise on numeric features (x train SD),0.25,1,AdaBoost,ada,0.7143441045159872,0.8528915619705209
+Gaussian noise on numeric features (x train SD),0.25,1,Gradient Boosting,gb,0.7220815795356332,0.8631687068341805
+Gaussian noise on numeric features (x train SD),0.25,2,Logistic Regression,logreg,0.7516323327711086,0.8776307271421874
+Gaussian noise on numeric features (x train SD),0.25,2,Categorical NB,nb,0.7764327820100934,0.8936545668560334
+Gaussian noise on numeric features (x train SD),0.25,2,k-NN,knn,0.7613839144252451,0.8781542655489234
+Gaussian noise on numeric features (x train SD),0.25,2,Decision Tree,dt,0.7669607399562719,0.8532229190429784
+Gaussian noise on numeric features (x train SD),0.25,2,Random Forest,rf,0.7732452053967396,0.9000066444446906
+Gaussian noise on numeric features (x train SD),0.25,2,AdaBoost,ada,0.7069444803120164,0.855765140105499
+Gaussian noise on numeric features (x train SD),0.25,2,Gradient Boosting,gb,0.7127944808007836,0.8640625634452184
+Gaussian noise on numeric features (x train SD),0.25,3,Logistic Regression,logreg,0.7505173080053789,0.8758130793125215
+Gaussian noise on numeric features (x train SD),0.25,3,Categorical NB,nb,0.7773792032419252,0.8932654457960969
+Gaussian noise on numeric features (x train SD),0.25,3,k-NN,knn,0.7584562166498319,0.8770599508864798
+Gaussian noise on numeric features (x train SD),0.25,3,Decision Tree,dt,0.7629314692650648,0.853632948186251
+Gaussian noise on numeric features (x train SD),0.25,3,Random Forest,rf,0.7694688132035057,0.89871703386452
+Gaussian noise on numeric features (x train SD),0.25,3,AdaBoost,ada,0.7078853136729566,0.8551250643680579
+Gaussian noise on numeric features (x train SD),0.25,3,Gradient Boosting,gb,0.7146126355600599,0.8640236599908454
+Gaussian noise on numeric features (x train SD),0.25,4,Logistic Regression,logreg,0.7528244466800804,0.8759448146569068
+Gaussian noise on numeric features (x train SD),0.25,4,Categorical NB,nb,0.7769775552230178,0.8934106199912882
+Gaussian noise on numeric features (x train SD),0.25,4,k-NN,knn,0.7603862618704054,0.875269296113369
+Gaussian noise on numeric features (x train SD),0.25,4,Decision Tree,dt,0.7654872322629733,0.852888072483509
+Gaussian noise on numeric features (x train SD),0.25,4,Random Forest,rf,0.7720162468123104,0.899353129856443
+Gaussian noise on numeric features (x train SD),0.25,4,AdaBoost,ada,0.7097603965981034,0.8571288085587829
+Gaussian noise on numeric features (x train SD),0.25,4,Gradient Boosting,gb,0.7157425039187989,0.8658321371025791
+Gaussian noise on numeric features (x train SD),0.5,0,Logistic Regression,logreg,0.741721397153124,0.8695951018445717
+Gaussian noise on numeric features (x train SD),0.5,0,Categorical NB,nb,0.7582110961529147,0.8756572636238802
+Gaussian noise on numeric features (x train SD),0.5,0,k-NN,knn,0.744244758039722,0.8631913740803905
+Gaussian noise on numeric features (x train SD),0.5,0,Decision Tree,dt,0.7246320140915291,0.8002334437972263
+Gaussian noise on numeric features (x train SD),0.5,0,Random Forest,rf,0.7286656969064667,0.8548962290007862
+Gaussian noise on numeric features (x train SD),0.5,0,AdaBoost,ada,0.6946183752813586,0.8167045723007866
+Gaussian noise on numeric features (x train SD),0.5,0,Gradient Boosting,gb,0.6862054402812117,0.8127781496052092
+Gaussian noise on numeric features (x train SD),0.5,1,Logistic Regression,logreg,0.739980191632932,0.8670807101619399
+Gaussian noise on numeric features (x train SD),0.5,1,Categorical NB,nb,0.7549675908610352,0.8763888446694944
+Gaussian noise on numeric features (x train SD),0.5,1,k-NN,knn,0.7415716255556334,0.8628065499920636
+Gaussian noise on numeric features (x train SD),0.5,1,Decision Tree,dt,0.7195980128124617,0.7953718385824446
+Gaussian noise on numeric features (x train SD),0.5,1,Random Forest,rf,0.7255232421841082,0.8535769145229104
+Gaussian noise on numeric features (x train SD),0.5,1,AdaBoost,ada,0.6933880528955769,0.8186147924718441
+Gaussian noise on numeric features (x train SD),0.5,1,Gradient Boosting,gb,0.6833655792295867,0.8163160568542984
+Gaussian noise on numeric features (x train SD),0.5,2,Logistic Regression,logreg,0.7383896525328786,0.8651902156860574
+Gaussian noise on numeric features (x train SD),0.5,2,Categorical NB,nb,0.7536914844224616,0.8729297248461626
+Gaussian noise on numeric features (x train SD),0.5,2,k-NN,knn,0.7475803548869402,0.8652032796333005
+Gaussian noise on numeric features (x train SD),0.5,2,Decision Tree,dt,0.7114091498873409,0.78563224775104
+Gaussian noise on numeric features (x train SD),0.5,2,Random Forest,rf,0.7192848259343918,0.8531251268904367
+Gaussian noise on numeric features (x train SD),0.5,2,AdaBoost,ada,0.6902972417961697,0.813444555108286
+Gaussian noise on numeric features (x train SD),0.5,2,Gradient Boosting,gb,0.6851643940741607,0.8120460783010894
+Gaussian noise on numeric features (x train SD),0.5,3,Logistic Regression,logreg,0.7402456031559267,0.8649418564947601
+Gaussian noise on numeric features (x train SD),0.5,3,Categorical NB,nb,0.7588081439788756,0.8782333125233017
+Gaussian noise on numeric features (x train SD),0.5,3,k-NN,knn,0.7395366318752281,0.8607527705950101
+Gaussian noise on numeric features (x train SD),0.5,3,Decision Tree,dt,0.7218448086095145,0.7970082349586384
+Gaussian noise on numeric features (x train SD),0.5,3,Random Forest,rf,0.725435047490437,0.8557430784727373
+Gaussian noise on numeric features (x train SD),0.5,3,AdaBoost,ada,0.6931064605524568,0.8244072255567492
+Gaussian noise on numeric features (x train SD),0.5,3,Gradient Boosting,gb,0.6851906735161323,0.8212210643662122
+Gaussian noise on numeric features (x train SD),0.5,4,Logistic Regression,logreg,0.7362423192389359,0.8623831108367201
+Gaussian noise on numeric features (x train SD),0.5,4,Categorical NB,nb,0.7582616723723274,0.8750682324485147
+Gaussian noise on numeric features (x train SD),0.5,4,k-NN,knn,0.7456252729007765,0.8639311453269252
+Gaussian noise on numeric features (x train SD),0.5,4,Decision Tree,dt,0.7177626913713453,0.7964538391047719
+Gaussian noise on numeric features (x train SD),0.5,4,Random Forest,rf,0.7185700197375389,0.8553679730383199
+Gaussian noise on numeric features (x train SD),0.5,4,AdaBoost,ada,0.6931258627596572,0.8219164239598675
+Gaussian noise on numeric features (x train SD),0.5,4,Gradient Boosting,gb,0.687500303388167,0.8210997398053915
+Gaussian noise on numeric features (x train SD),1.0,0,Logistic Regression,logreg,0.7207449357811773,0.8460323552157046
+Gaussian noise on numeric features (x train SD),1.0,0,Categorical NB,nb,0.7108444467599596,0.8271994784572337
+Gaussian noise on numeric features (x train SD),1.0,0,k-NN,knn,0.7155207965802085,0.8311368598723528
+Gaussian noise on numeric features (x train SD),1.0,0,Decision Tree,dt,0.6403457532918885,0.7257955915032318
+Gaussian noise on numeric features (x train SD),1.0,0,Random Forest,rf,0.6325114291865089,0.756094605356899
+Gaussian noise on numeric features (x train SD),1.0,0,AdaBoost,ada,0.6347218423323489,0.731680625768264
+Gaussian noise on numeric features (x train SD),1.0,0,Gradient Boosting,gb,0.6277718418580005,0.7358432377087001
+Gaussian noise on numeric features (x train SD),1.0,1,Logistic Regression,logreg,0.7120199799827702,0.8384103927420515
+Gaussian noise on numeric features (x train SD),1.0,1,Categorical NB,nb,0.7211856171243645,0.8313040380228346
+Gaussian noise on numeric features (x train SD),1.0,1,k-NN,knn,0.7033116935001484,0.8239475072719755
+Gaussian noise on numeric features (x train SD),1.0,1,Decision Tree,dt,0.6413521032720491,0.7221311975596431
+Gaussian noise on numeric features (x train SD),1.0,1,Random Forest,rf,0.6334510751973041,0.7539735740283422
+Gaussian noise on numeric features (x train SD),1.0,1,AdaBoost,ada,0.6404677677627925,0.7366563746986928
+Gaussian noise on numeric features (x train SD),1.0,1,Gradient Boosting,gb,0.6260593316870028,0.736395153431302
+Gaussian noise on numeric features (x train SD),1.0,2,Logistic Regression,logreg,0.7235887930491576,0.8493219321122321
+Gaussian noise on numeric features (x train SD),1.0,2,Categorical NB,nb,0.7224362009821246,0.8333503193486229
+Gaussian noise on numeric features (x train SD),1.0,2,k-NN,knn,0.7115393289245117,0.8321188476594943
+Gaussian noise on numeric features (x train SD),1.0,2,Decision Tree,dt,0.6487473259832154,0.7286700636390148
+Gaussian noise on numeric features (x train SD),1.0,2,Random Forest,rf,0.6452986939096971,0.7663955998549297
+Gaussian noise on numeric features (x train SD),1.0,2,AdaBoost,ada,0.6472334449053436,0.7431493295109319
+Gaussian noise on numeric features (x train SD),1.0,2,Gradient Boosting,gb,0.6399877834245504,0.7445338483700809
+Gaussian noise on numeric features (x train SD),1.0,3,Logistic Regression,logreg,0.7131734794712435,0.8416585572142058
+Gaussian noise on numeric features (x train SD),1.0,3,Categorical NB,nb,0.7133748742642225,0.8298455478067795
+Gaussian noise on numeric features (x train SD),1.0,3,k-NN,knn,0.710665443172354,0.8283756662901481
+Gaussian noise on numeric features (x train SD),1.0,3,Decision Tree,dt,0.6452753605138165,0.7269791043749979
+Gaussian noise on numeric features (x train SD),1.0,3,Random Forest,rf,0.6361815144321663,0.7562794039748546
+Gaussian noise on numeric features (x train SD),1.0,3,AdaBoost,ada,0.6435462640340689,0.7354377074081867
+Gaussian noise on numeric features (x train SD),1.0,3,Gradient Boosting,gb,0.6316995741385986,0.7382224045599346
+Gaussian noise on numeric features (x train SD),1.0,4,Logistic Regression,logreg,0.7138231193610707,0.8396305596468108
+Gaussian noise on numeric features (x train SD),1.0,4,Categorical NB,nb,0.7191074683391743,0.8330100222681182
+Gaussian noise on numeric features (x train SD),1.0,4,k-NN,knn,0.7054335861505747,0.8237541723882719
+Gaussian noise on numeric features (x train SD),1.0,4,Decision Tree,dt,0.6434362136171862,0.7250256261004862
+Gaussian noise on numeric features (x train SD),1.0,4,Random Forest,rf,0.6399544602786749,0.7586793923932182
+Gaussian noise on numeric features (x train SD),1.0,4,AdaBoost,ada,0.6472901749645076,0.741434751322429
+Gaussian noise on numeric features (x train SD),1.0,4,Gradient Boosting,gb,0.6321040386722696,0.7416240487831438

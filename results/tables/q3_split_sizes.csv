@@ -1,0 +1,4 @@
+partition,rows,target mean
+train,12384,2.069424002745478
+validation,4128,2.069923936531008
+test (locked),4128,

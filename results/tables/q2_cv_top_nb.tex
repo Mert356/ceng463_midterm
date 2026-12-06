@@ -1,0 +1,19 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Categorical NB: five best configurations of the grid (35 configurations, 5-fold stratified CV on the training partition).}
+\label{tab:q2_cv_top_nb}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{rrrrrrrr}
+\toprule
+alpha & n\_bins & mean\_test\_f1\_macro & std\_test\_f1\_macro & mean\_train\_f1\_macro & mean\_test\_roc\_auc & mean\_test\_accuracy & mean\_fit\_time \\
+\midrule
+0.1000 & 40 & 0.7762 & 0.0044 & 0.7772 & 0.9026 & 0.8195 & 0.0838 \\
+0.0100 & 40 & 0.7762 & 0.0045 & 0.7772 & 0.9025 & 0.8195 & 0.0895 \\
+1.0000 & 40 & 0.7761 & 0.0044 & 0.7772 & 0.9025 & 0.8194 & 0.0884 \\
+2.0000 & 40 & 0.7761 & 0.0041 & 0.7772 & 0.9024 & 0.8194 & 0.0822 \\
+0.5000 & 40 & 0.7760 & 0.0045 & 0.7773 & 0.9026 & 0.8193 & 0.0782 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
