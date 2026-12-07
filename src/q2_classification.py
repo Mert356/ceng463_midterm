@@ -288,7 +288,6 @@ def main() -> None:
     log("Q2 error analysis")
     # finalized candidate = best Q2 model by CV macro-F1 (excluding the GaussianNB representation variant)
     cand = max(["logreg", "nb", "knn"], key=lambda n: cvres[n].iloc[0]["mean_test_f1_macro"])
-    m = models[cand]
     p = scores[cand]
     yhat = preds[cand]
     err = Xva.copy()
@@ -360,6 +359,7 @@ def main() -> None:
     kva = key(Xva)
     wrong_mask = (seg.error != "correct").to_numpy()
     twin = kva.isin(lab.index).to_numpy()
+    # "mixed labels": positive rate of the identical training rows between 1% and 99%
     mixed = kva.map(lab["mean"]).between(0.01, 0.99).to_numpy()
     amb = {
         "candidate": MODEL_LABELS[cand],

@@ -28,7 +28,7 @@ export N_JOBS=8                                   # parallel workers (~15 min in
 .venv/bin/python src/q4_trees_ensembles.py
 .venv/bin/python src/q5_model_selection.py        # freezes candidates + selection rule
 .venv/bin/python src/final_test_evaluation.py     # the only script that loads the test partitions
-.venv/bin/python src/post_hoc_analysis.py         # validation-only checks of the frozen selection
+.venv/bin/python src/post_hoc_analysis.py         # post-hoc checks on train/validation data only
 cd report && tectonic main.tex                   # or: pdflatex main.tex (run twice)
 ```
 
@@ -46,7 +46,8 @@ test evaluation requires the frozen selection written by Q5.
   60/20/20 split → 29,274 / 9,758 / 9,758 rows. California Housing: 60/20/20 split stratified on target deciles.
 * Every transformation (imputation, log1p, scaling, one-hot/ordinal encoding, binning) is a pipeline stage
   fitted on training data / training folds only.
-* Hyper-parameters: 5-fold stratified CV on the training partition (macro-F1; RMSE for regression).
+* Hyper-parameters: 5-fold stratified CV on the training partition (macro-F1); for regression, plain shuffled
+  5-fold `KFold` on the training partition (RMSE).
 * Validation partition: model comparison, error analysis, robustness, permutation importance, bootstrap.
 * Test partition: returned by the loader only with `include_test=True`, used only by
   `final_test_evaluation.py` after `q5_model_selection.py` has frozen the candidates and the selection rule
@@ -65,5 +66,5 @@ See `results/tables/environment.csv` (Python 3.12, scikit-learn 1.9.1, macOS, Ap
   regression models (`q3_frozen_models.joblib`) were saved without a hash.
 * Re-running `final_test_evaluation.py` appends a new entry to `results/artifacts/test_access_log.json`;
   the submitted log shows a single evaluation access.
-* `post_hoc_analysis.py` runs after the test evaluation, loads the frozen models, uses validation data
-  only and changes nothing.
+* `post_hoc_analysis.py` runs after the test evaluation, loads the frozen models, uses training and
+  validation data only (never the test partitions) and changes nothing.

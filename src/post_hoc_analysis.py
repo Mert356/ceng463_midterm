@@ -1,4 +1,4 @@
-"""Post-hoc analysis of the frozen selection (validation data only).
+"""Post-hoc analysis of the frozen selection (training and validation data only).
 
 Runs after the single test evaluation but does not load the test partition.
 Nothing here changes a model, a hyper-parameter, the selection rule or the

@@ -98,7 +98,7 @@ def audit() -> None:
     pairs = pd.DataFrame(pairs).sort_values("Pearson r", key=np.abs, ascending=False).head(6)
     save_table(pairs, "q3_high_corr_pairs", "Most strongly correlated predictor pairs (whole dataset, label-free statistic).", float_format="%.3f")
 
-    capped = int((y >= 5.0).sum())
+    capped = int((y >= 5.0).sum())  # at the census cap: 5.00001 (a few rows are stored as 5.0)
     facts = {
         "n": n,
         "target_capped_at_5.00001": capped,
