@@ -5,7 +5,8 @@ Nothing here changes a model, a hyper-parameter, the selection rule or the
 selected model; all fitted models are loaded from the frozen file. It reports
 the size of the selected decision tree and a paired bootstrap of the validation
 macro-F1 difference between the selected model and the other relevant
-candidates.
+candidates, and the largest Q3 ratio-feature values in the training and
+validation partitions.
 """
 from __future__ import annotations
 
@@ -25,6 +26,7 @@ from common import (  # noqa: E402
     MODEL_LABELS,
     clf_metrics,
     get_adult_splits,
+    get_california_splits,
     log,
     save_json,
     save_table,
@@ -76,8 +78,20 @@ def selected_model_analysis() -> None:
     )
 
 
+def q3_extreme_ratio_features() -> None:
+    """Largest per-household ratio features in the Q3 training and validation partitions
+    (the test partition is not loaded)."""
+    log("Post-hoc part 2: Q3 extreme ratio features in train / validation")
+    R = get_california_splits()
+    out = {}
+    for c in ["AveOccup", "AveRooms", "AveBedrms"]:
+        out[c] = {"train_max": float(R["X_train"][c].max()), "val_max": float(R["X_val"][c].max())}
+    save_json(out, "q3_extreme_ratio_features")
+
+
 def main() -> None:
     selected_model_analysis()
+    q3_extreme_ratio_features()
     log("Post-hoc analysis done")
 
 

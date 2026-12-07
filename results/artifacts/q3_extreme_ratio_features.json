@@ -1,0 +1,14 @@
+{
+  "AveOccup": {
+    "train_max": 599.7142857142857,
+    "val_max": 63.75
+  },
+  "AveRooms": {
+    "train_max": 61.8125,
+    "val_max": 62.422222222222224
+  },
+  "AveBedrms": {
+    "train_max": 11.410714285714286,
+    "val_max": 15.3125
+  }
+}
